@@ -22,6 +22,12 @@ A free, self-updating page that forecasts how much oil will swing over the next 
 
 - `map_data.py` builds `docs/map.json` for the interactive map: ship traffic at 28 straits since 2019 and news risk for 44 countries. `docs/map.js` draws it. The libraries in `docs/lib` are open source.
 
+- `shock_library.json` holds the sourced cause of each shock. Edit it to add or correct one.
+- `get_brent.py` fetches Brent from the US EIA or FRED.
+
+## Correction, 25 December 2026
+The Brent series lacks hundreds of days, mostly 1993 to 2006. The first version counted rows as days, which shifted some shocks and their outcomes. Prices now sit on a weekday calendar. Old results are in `data/superseded/`.
+
 ## Limits
 - It forecasts the size of price swings, not direction. Research only, not investment advice.
 - Prices arrive a day or more late, so part of each five-day window may have passed when the forecast is logged (`lag_days`).

@@ -1,0 +1,427 @@
+{
+ "note": "Causes are paraphrased from the linked sources. The supply and type labels are Claude's reading of them, made with the outcomes known. Shocks with no entry have no source yet.",
+ "shocks": {
+  "1988-10-14": {
+   "title": "Hopes of an OPEC deal",
+   "supply": "cut",
+   "type": "producers",
+   "ev": "direct",
+   "what": "Prices jumped before a possible OPEC agreement to limit output. The deal came six weeks later, on 28 November.",
+   "src": [
+    [
+     "US EIA oil chronology",
+     "https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm"
+    ]
+   ]
+  },
+  "1990-04-10": {
+   "title": "OPEC pumping too much",
+   "supply": "more",
+   "type": "producers",
+   "ev": "background",
+   "what": "OPEC was producing about 23.5 million barrels a day in April. In early May its members agreed to cut roughly 1.4 million.",
+   "src": [
+    [
+     "Oil & Gas Journal, May 1990",
+     "https://www.ogj.com/home/article/17213963/prices-up-but-market-skeptical-on-opec-cuts"
+    ]
+   ]
+  },
+  "1990-07-16": {
+   "title": "Iraq presses OPEC to cut",
+   "supply": "cut",
+   "type": "producers",
+   "ev": "direct",
+   "overtaken": true,
+   "what": "Prices rebounded on optimism about OPEC's Geneva meeting, while Iraq threatened neighbours it accused of overproducing.",
+   "then": "Iraq invaded Kuwait on 2 August. The price 120 days later reflects that second, bigger shock.",
+   "loc": [
+    47.5,
+    29.3
+   ],
+   "src": [
+    [
+     "Oil & Gas Journal, July 1990",
+     "https://www.ogj.com/drilling-production/article/17214698/ogj-newsletter"
+    ],
+    [
+     "UPI, 27 July 1990",
+     "https://www.upi.com/Archives/1990/07/27/OPEC-puts-lid-on-oil-production/2530649051200/"
+    ]
+   ]
+  },
+  "1990-10-22": {
+   "title": "Gulf crisis fears cool",
+   "supply": "eased",
+   "type": "war",
+   "ev": "background",
+   "what": "US crude had peaked near $41 on 11 October and was falling. By early November, Saudi output was reported rising and demand weakening.",
+   "loc": [
+    47.5,
+    29.3
+   ],
+   "src": [
+    [
+     "Canada Energy Regulator",
+     "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2020/market-snapshot-how-does-early-2020-crude-oil-price-drop-compare-other-historic-events-in-global-crude-oil-markets.html"
+    ],
+    [
+     "US EIA oil chronology",
+     "https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm"
+    ]
+   ]
+  },
+  "1991-01-16": {
+   "title": "Eve of the Gulf War",
+   "supply": "feared",
+   "type": "war",
+   "ev": "direct",
+   "what": "Peace talks in Geneva collapsed and US air attacks on Iraq began on 16 January.",
+   "then": "Crude fell $9 to $10 in one day as the war began and the US released emergency oil.",
+   "loc": [
+    44.4,
+    33.3
+   ],
+   "src": [
+    [
+     "US EIA oil chronology",
+     "https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm"
+    ]
+   ]
+  },
+  "1996-04-11": {
+   "title": "Stocks run low",
+   "supply": "tight",
+   "type": "stocks",
+   "ev": "direct",
+   "what": "Shortages of stored oil pushed prices to a five-year high on 11 April.",
+   "then": "Prices came off as talks on letting Iraq sell oil again continued.",
+   "src": [
+    [
+     "Oil & Gas Journal, April 1996",
+     "https://www.ogj.com/general-interest/companies/article/17234558/ogj-newsletter"
+    ]
+   ]
+  },
+  "1998-01-29": {
+   "title": "US and Iraq standoff",
+   "supply": "feared",
+   "type": "war",
+   "ev": "direct",
+   "what": "A confrontation over Iraq lifted crude from a near four-year low, despite a mild winter and plenty of oil.",
+   "loc": [
+    44.4,
+    33.3
+   ],
+   "src": [
+    [
+     "Oil & Gas Journal, February 1998",
+     "https://www.ogj.com/home/article/17226139/oil-price-rallies-as-us-threatens-iraq"
+    ]
+   ]
+  },
+  "2001-09-24": {
+   "title": "After the 11 September attacks",
+   "supply": "none",
+   "type": "economy",
+   "ev": "direct",
+   "what": "Crude fell to near two-year lows on fears of recession. OPEC left its output limits unchanged three days later.",
+   "loc": [
+    -74,
+    40.7
+   ],
+   "src": [
+    [
+     "US EIA oil chronology",
+     "https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm"
+    ]
+   ]
+  },
+  "2003-03-17": {
+   "title": "Eve of the Iraq war",
+   "supply": "eased",
+   "type": "war",
+   "ev": "background",
+   "what": "US crude had hit its highest since 1990 on 12 March. It then fell sharply as the war approached. Fighting began on 19 March.",
+   "then": "Within days, coalition forces held most of Iraq's southern oilfields.",
+   "loc": [
+    44.4,
+    33.3
+   ],
+   "src": [
+    [
+     "US EIA oil chronology",
+     "https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm"
+    ]
+   ]
+  },
+  "2004-12-07": {
+   "title": "A warm winter",
+   "supply": "none",
+   "type": "weather",
+   "ev": "direct",
+   "what": "Mild weather in the northeastern US cut demand for heating oil.",
+   "then": "OPEC voted on 10 December to rein in excess production.",
+   "src": [
+    [
+     "Fox News, 7 December 2004",
+     "https://www.foxnews.com/story/crude-tumbles-to-three-month-low"
+    ],
+    [
+     "Oil & Gas Journal, December 2004",
+     "https://www.ogj.com/general-interest/article/17292027/market-watchcolder-weather-drives-up-energy-prices"
+    ]
+   ]
+  },
+  "2008-09-16": {
+   "title": "Lehman Brothers collapses",
+   "supply": "none",
+   "type": "economy",
+   "ev": "direct",
+   "what": "The bank's failure set off selling of oil and fears of a deep recession.",
+   "then": "The financial crisis went global and demand shrank.",
+   "loc": [
+    -74,
+    40.7
+   ],
+   "src": [
+    [
+     "The National, September 2008",
+     "https://www.thenationalnews.com/business/oil-prices-plummet-by-5-1.561188"
+    ],
+    [
+     "New York Fed",
+     "https://libertystreeteconomics.newyorkfed.org/2020/05/putting-the-current-oil-price-collapse-into-historical-perspective"
+    ]
+   ]
+  },
+  "2009-01-02": {
+   "title": "OPEC cuts, Gaza and a gas dispute",
+   "supply": "cut",
+   "type": "producers",
+   "ev": "direct",
+   "what": "Large OPEC cuts were taking hold, while fighting in Gaza and a Russia and Ukraine gas dispute added support.",
+   "src": [
+    [
+     "Oil & Gas Journal, January 2009",
+     "https://www.ogj.com/general-interest/article/17276076/market-watch-oil-price-rises-amid-geopolitical-tensions"
+    ],
+    [
+     "Peak Oil Review, January 2009",
+     "https://www.resilience.org/stories/2009-01-12/peak-oil-review-jan-12/"
+    ]
+   ]
+  },
+  "2011-08-08": {
+   "title": "US loses its top credit rating",
+   "supply": "none",
+   "type": "economy",
+   "ev": "direct",
+   "what": "Oil fell with other markets on the first trading day after the US credit downgrade, on fears of a slowdown.",
+   "loc": [
+    -74,
+    40.7
+   ],
+   "src": [
+    [
+     "Oil & Gas Journal, August 2011",
+     "https://www.ogj.com/general-interest/economics-markets/article/17264636/market-watch-energy-prices-plunge-first-trading-day-after-us-credit-downgrade"
+    ]
+   ]
+  },
+  "2014-10-15": {
+   "title": "Shale boom meets weak demand",
+   "supply": "more",
+   "type": "producers",
+   "ev": "direct",
+   "what": "The International Energy Agency cut its demand forecast while US shale and OPEC output kept rising.",
+   "src": [
+    [
+     "Fortune, 14 October 2014",
+     "https://fortune.com/2014/10/14/oil-markets-rattled-as-agency-predicts-weaker-demand/"
+    ]
+   ]
+  },
+  "2015-01-07": {
+   "title": "The glut deepens",
+   "supply": "more",
+   "type": "producers",
+   "ev": "background",
+   "what": "World production was running well ahead of demand.",
+   "src": [
+    [
+     "US EIA, 6 January 2015",
+     "https://www.eia.gov/todayinenergy/detail.php?id=19451"
+    ]
+   ]
+  },
+  "2015-09-01": {
+   "title": "Hopes that the glut will end",
+   "supply": "cut",
+   "type": "producers",
+   "ev": "direct",
+   "what": "OPEC said it was ready to talk to other producers, and US output figures were revised down. It was the biggest three-day gain since 1990.",
+   "src": [
+    [
+     "World Oil, 31 August 2015",
+     "https://worldoil.com/news/2015/8/31/oil-caps-biggest-three-day-gain-since-1990-as-opec-ready-to-talk"
+    ]
+   ]
+  },
+  "2016-01-11": {
+   "title": "Glut, with Iran about to return",
+   "supply": "more",
+   "type": "producers",
+   "ev": "background",
+   "what": "World stocks were growing by about 1.7 million barrels a day, and sanctions on Iran were lifted on 16 January.",
+   "src": [
+    [
+     "US EIA report, February 2016",
+     "https://www.eia.gov/analysis/requests/ndaa/pdf/ndaa.pdf"
+    ]
+   ]
+  },
+  "2018-11-23": {
+   "title": "Iran sanctions softer than expected",
+   "supply": "more",
+   "type": "producers",
+   "ev": "background",
+   "what": "The US let eight countries keep buying Iranian oil while Saudi, Russian and US output rose.",
+   "src": [
+    [
+     "Daily Telegraph, November 2018",
+     "https://www.pressreader.com/uk/the-daily-telegraph/20181110/282432760175207"
+    ]
+   ]
+  },
+  "2019-08-07": {
+   "title": "US and China trade war",
+   "supply": "none",
+   "type": "economy",
+   "ev": "direct",
+   "what": "Trade tension raised doubts about demand, and US stocks rose unexpectedly.",
+   "src": [
+    [
+     "CNBC, 7 August 2019",
+     "https://www.cnbc.com/2019/08/07/oil-markets-us-china-trade-in-focus.html"
+    ]
+   ]
+  },
+  "2020-03-09": {
+   "title": "Price war in a pandemic",
+   "supply": "more",
+   "type": "producers",
+   "ev": "direct",
+   "what": "Russia refused deeper cuts, and Saudi Arabia slashed its prices, just as Covid was cutting demand.",
+   "src": [
+    [
+     "S&P Dow Jones Indices, March 2020",
+     "https://www.spglobal.com/en/research-insights/articles/oil-prices-plunge-in-response-to-the-collapse-of-the-opec-alliance"
+    ]
+   ]
+  },
+  "2021-11-30": {
+   "title": "Omicron appears",
+   "supply": "none",
+   "type": "pandemic",
+   "ev": "direct",
+   "what": "A new Covid variant raised fears of lower fuel use. Brent fell nearly 12% on 26 November.",
+   "src": [
+    [
+     "US EIA, December 2021",
+     "https://www.eia.gov/todayinenergy/detail.php?id=50618"
+    ]
+   ]
+  },
+  "2022-03-02": {
+   "title": "Russia invades Ukraine",
+   "supply": "feared",
+   "type": "war",
+   "ev": "direct",
+   "what": "The invasion of 24 February and new sanctions raised fears of losing Russian oil.",
+   "then": "Energy agencies' member countries released 60 million barrels from reserves.",
+   "loc": [
+    31,
+    49
+   ],
+   "src": [
+    [
+     "US EIA, March 2022",
+     "https://www.eia.gov/todayinenergy/detail.php?id=51498"
+    ],
+    [
+     "Yahoo Finance, March 2022",
+     "https://uk.finance.yahoo.com/news/oil-prices-brent-west-texas-russia-crude-iea-reserves-supply-uk-us-ban-104858655.html"
+    ]
+   ]
+  },
+  "2024-10-07": {
+   "title": "Iran and Israel trade blows",
+   "supply": "feared",
+   "type": "war",
+   "ev": "direct",
+   "what": "After Iran's missile attack, traders feared Israel would hit Iranian oil sites.",
+   "loc": [
+    51.4,
+    32.5
+   ],
+   "src": [
+    [
+     "Dawn, 8 October 2024",
+     "https://www.dawn.com/news/1863768"
+    ]
+   ]
+  },
+  "2025-04-07": {
+   "title": "US tariffs and a surprise OPEC+ increase",
+   "supply": "more",
+   "type": "economy",
+   "ev": "direct",
+   "what": "New US tariffs threatened demand in the same days that OPEC+ raised output faster than planned.",
+   "src": [
+    [
+     "Fortune, 3 April 2025",
+     "https://fortune.com/2025/04/03/energy-sector-oil-prices-stocks-outlook/"
+    ]
+   ]
+  },
+  "2026-03-03": {
+   "title": "Strait of Hormuz shuts",
+   "supply": "lost",
+   "type": "war",
+   "ev": "direct",
+   "what": "The US and Israeli war on Iran halted shipping through Hormuz and stopped production from Qatar to Iraq.",
+   "loc": [
+    56.4,
+    26.5
+   ],
+   "src": [
+    [
+     "Reuters, 3 March 2026",
+     "https://www.aol.com/articles/global-energy-costs-soar-iran-115408677.html"
+    ]
+   ]
+  },
+  "2026-07-23": {
+   "title": "The Red Sea route comes under attack",
+   "supply": "lost",
+   "type": "war",
+   "ev": "direct",
+   "what": "The Houthis attacked Saudi tankers in the Red Sea, the detour Saudi Arabia was using while Hormuz was disrupted.",
+   "loc": [
+    40,
+    18
+   ],
+   "src": [
+    [
+     "Rigzone, 23 July 2026",
+     "https://www.rigzone.com/news/wire/oil_surges_above_100-23-jul-2026-184203-article/"
+    ],
+    [
+     "Quartz, 23 July 2026",
+     "https://finance.yahoo.com/energy/articles/brent-crude-surges-past-100-133155512.html"
+    ]
+   ]
+  }
+ }
+}

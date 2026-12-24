@@ -11,12 +11,19 @@ URL = {"brent": B+"oil-prices/main/data/brent-daily.csv",
 def get(n):
     p = os.path.join(D, n+".csv")
     return pd.read_csv(p if os.path.exists(p) else URL[n])
+def weekdays(s):
+    """The Brent series lacks hundreds of days, mostly 1993 to 2006. Put prices on a Monday-to-Friday calendar and carry
+    the last one forward, so 'five days' and '120 days' mean the same everywhere. A gap's move lands on the day it ends."""
+    return s.asfreq("B").ffill() if len(s) else s
+def raw_brent():
+    b = get("brent"); return pd.Series(b.Price.values, pd.to_datetime(b.Date)).dropna().sort_index()
 def load():
-    b = get("brent"); b = pd.Series(b.Price.values, pd.to_datetime(b.Date))
+    b = raw_brent(); b = b[b.index.dayofweek < 5]
     v = get("vix"); v = pd.Series(v.CLOSE.values, pd.to_datetime(v.DATE))
     f = get("fx"); f = f[f.Country == "India"]
     f = pd.Series(f["Exchange rate"].values, pd.to_datetime(f.Date))
-    return [s.dropna().sort_index() for s in (b, v, f)]
+    v, f = v.dropna().sort_index(), f.dropna().sort_index()
+    return [weekdays(b), v, weekdays(f)]
 def rv(r, n): return np.sqrt((r**2).rolling(n).mean()*252)*100   # annualised %
 def table(price, extra, start):
     r = np.log(price).diff()
@@ -50,11 +57,13 @@ def boot(a, b, n=4000, L=13):
         r.append(100*(1-b[i].mean()/a[i].mean()))
     return np.percentile(r, [2.5, 97.5])
 def shocks(b, fx, z=3, gap=60, H=120):
+    real = raw_brent().index; stale = pd.Series(b.index, b.index).where(b.index.isin(real)).ffill()
+    age = pd.Series([np.busday_count(x.date(), t.date()) for t, x in stale.items()], b.index)   # weekdays since a real price
     lb = np.log(b); r5 = lb.diff(5); sd = lb.diff().rolling(250).std().shift(5)*np.sqrt(5)
     Z = (r5/sd).dropna(); last = -10**9; rows = []; lf = np.log(fx)
     for t in Z.index[Z.abs() > z]:
         i = b.index.get_loc(t)
-        if i-last < gap: continue
+        if i-last < gap or age.iloc[i] > 0 or age.iloc[i-5] > 3: continue   # needs a real price today and a fresh one before
         last = i
         if i+H >= len(b): keep = np.nan
         else: keep = (lb.iloc[i+H]-lb.iloc[i-5])/r5[t]

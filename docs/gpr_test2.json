@@ -1,0 +1,68 @@
+{
+ "status": "done",
+ "verdict": "none",
+ "main": {
+  "weeks": 261,
+  "cut": -2.62,
+  "lo": -6.19,
+  "hi": 0.46
+ },
+ "base": {
+  "vs_last_month": 14.4
+ },
+ "extra": [
+  {
+   "name": "Saudi Arabia only",
+   "weeks": 261,
+   "cut": -2.04,
+   "lo": -4.68,
+   "hi": 0.68
+  },
+  {
+   "name": "Russia only",
+   "weeks": 261,
+   "cut": -2.83,
+   "lo": -6.69,
+   "hi": -0.34
+  },
+  {
+   "name": "Venezuela only",
+   "weeks": 261,
+   "cut": -1.71,
+   "lo": -4.82,
+   "hi": 0.55
+  },
+  {
+   "name": "Israel, a rough stand-in for Iran tensions",
+   "weeks": 261,
+   "cut": -4.48,
+   "lo": -9.03,
+   "hi": -0.31
+  },
+  {
+   "name": "World index, next month",
+   "weeks": 261,
+   "cut": -1.7,
+   "lo": -3.28,
+   "hi": -0.4
+  },
+  {
+   "name": "Rupee instead of oil",
+   "weeks": 261,
+   "cut": -4.66,
+   "lo": -8.7,
+   "hi": -1.88
+  }
+ ],
+ "control": {
+  "runs": 200,
+  "median": -1.06,
+  "best": 3.64,
+  "beat_real": 174
+ },
+ "test": "66693c0f9508",
+ "ran_at": "2026-12-24T22:58:31+00:00",
+ "file": "https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls",
+ "gpr_from": "1985-01-01",
+ "gpr_to": "2026-11-01"
+}

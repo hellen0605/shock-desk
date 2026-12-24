@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:16:27+00:00",
+ "updated": "2026-12-24T23:20:11+00:00",
  "sources": [
   {
    "name": "Brent oil price",
@@ -36,11 +36,11 @@
  ],
  "now": {
   "data_date": "2026-12-22",
-  "forecast": 45.77,
-  "lo80": 26.32,
-  "hi80": 78.43,
+  "forecast": 41.33,
+  "lo80": 24.64,
+  "hi80": 76.81,
   "no_change": 58.46,
-  "usual": 29.04
+  "usual": 27.07
  },
  "hormuz": {
   "through": "2026-12-20",

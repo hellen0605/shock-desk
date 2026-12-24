@@ -1,0 +1,66 @@
+{
+ "status": "done",
+ "verdict": "pass",
+ "main": {
+  "weeks": 1146,
+  "cut": 0.78,
+  "lo": 0.12,
+  "hi": 1.47
+ },
+ "extra": [
+  {
+   "name": "Instead of VIX, not on top of it",
+   "weeks": 1146,
+   "cut": 0.21,
+   "lo": -0.25,
+   "hi": 0.69
+  },
+  {
+   "name": "Threats only",
+   "weeks": 1146,
+   "cut": 0.73,
+   "lo": 0.09,
+   "hi": 1.42
+  },
+  {
+   "name": "Acts only",
+   "weeks": 1146,
+   "cut": 0.54,
+   "lo": -0.25,
+   "hi": 1.39
+  },
+  {
+   "name": "Only weeks when risk was high",
+   "weeks": 104,
+   "cut": 3.59,
+   "lo": -0.01,
+   "hi": 7.39
+  },
+  {
+   "name": "If the index came out instantly",
+   "weeks": 1146,
+   "cut": 0.78,
+   "lo": 0.12,
+   "hi": 1.45
+  },
+  {
+   "name": "Rupee instead of oil",
+   "weeks": 1145,
+   "cut": -0.0,
+   "lo": -0.67,
+   "hi": 0.66
+  }
+ ],
+ "control": {
+  "runs": 100,
+  "median": -0.42,
+  "best": 1.1,
+  "beat_real": 2
+ },
+ "test": "c1f166202ac7",
+ "ran_at": "2026-12-24T23:20:13+00:00",
+ "file": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls",
+ "gpr_from": "1985-01-01",
+ "gpr_to": "2026-12-21",
+ "delay_days": 8
+}

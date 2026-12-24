@@ -17,6 +17,8 @@ A free, self-updating page that forecasts how much oil will swing over the next 
 - `data/forecasts.csv` and `data/outcomes.csv` are only ever added to. Git history shows any edit.
 - `data/seen.csv` records when each price was first seen, so later tests cannot use revised data.
 
+- `gpr_test.py` tests whether the Geopolitical Risk index helps. Its rules were fixed before the result was seen, and the result is in `docs/gpr_test.json`.
+
 ## Limits
 - It forecasts the size of price swings, not direction. Research only, not investment advice.
 - Prices arrive a day or more late, so part of each five-day window may have passed when the forecast is logged (`lag_days`).

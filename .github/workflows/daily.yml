@@ -24,6 +24,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python update.py
+      - name: Risk index test (runs once)
+        run: python gpr_test.py
+        continue-on-error: true
       - name: Save today's data
         run: |
           git config user.name "shock-desk-bot"

@@ -56,10 +56,10 @@ def hormuz():
     return d.set_index("date").sort_index()
 
 def hormuz_view(d):
-    last = d.index[-1]; b = d[d.index.year == 2025].n_total
+    last = d.index[-1]; b = d["2022":"2023"].n_total
     m = d.n_total["2025":].resample("MS").mean()
     return dict(through=str(last.date()), recent=round(float(d.n_total.iloc[-7:].mean()), 1), days=min(7, len(d)),
-                normal=round(float(b.mean()), 1) if len(b) > 300 else None, normal_note="2025 average, same source",
+                normal=round(float(b.mean()), 1) if len(b) > 300 else None, normal_note="2022 to 2023 average, same source",
                 months=[[k.strftime("%Y-%m"), round(float(v), 1)] for k, v in m.dropna().items()])
 
 def main():

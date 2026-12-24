@@ -24,6 +24,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python update.py
+      - name: Map data
+        run: python map_data.py
+        continue-on-error: true
       - name: Risk index test (runs once)
         run: python gpr_test.py
         continue-on-error: true

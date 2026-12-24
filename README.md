@@ -18,6 +18,7 @@ A free, self-updating page that forecasts how much oil will swing over the next 
 - `data/seen.csv` records when each price was first seen, so later tests cannot use revised data.
 
 - `gpr_test.py` tests whether the Geopolitical Risk index helps. Its rules were fixed before the result was seen, and the result is in `docs/gpr_test.json`.
+- `gpr_test2.py` tests risk in producer countries over a month, with a stricter bar. The result is in `docs/gpr_test2.json`.
 
 ## Limits
 - It forecasts the size of price swings, not direction. Research only, not investment advice.

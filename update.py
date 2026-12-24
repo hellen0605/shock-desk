@@ -74,7 +74,7 @@ def library(s, b):
         r["lib"] = L[min(k, key=lambda d: abs((pd.Timestamp(d)-t).days))] if k else None; out.append(r)
     pat = []
     for c, name in SUP.items():
-        g = [r for r in out if r["lib"] and r["lib"]["supply"] == c and r["path"] != "open" and not r["lib"].get("overtaken")]
+        g = [r for r in out if r["lib"] and r["lib"]["supply"] == c and r["path"] != "open" and not r["lib"].get("overtaken") and not r["lib"].get("disputed")]
         if g: pat.append(dict(code=c, name=name, lasted=sum(r["path"] == "lasted" for r in g), n=len(g)))
     return out, sorted(pat, key=lambda p: -p["n"])
 

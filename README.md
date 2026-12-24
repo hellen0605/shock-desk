@@ -22,6 +22,9 @@ A free, self-updating page that forecasts how much oil will swing over the next 
 
 - `map_data.py` builds `docs/map.json` for the interactive map: ship traffic at 28 straits since 2019 and news risk for 44 countries. `docs/map.js` draws it. The libraries in `docs/lib` are open source.
 
+- `india.py` builds `docs/india.json`: how Indian shares, sectors, the rupee and India VIX stand, and how they moved around past oil shocks.
+- `team/` holds the AI team's charter, roles, tasks, log and brief rules. `check_brief.py` checks the brief's format.
+
 - `shock_library.json` holds the sourced cause of each shock. Edit it to add or correct one.
 - `get_brent.py` fetches Brent from the US EIA or FRED.
 

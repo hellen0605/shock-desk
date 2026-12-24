@@ -1,5 +1,5 @@
 {
- "note": "Causes are paraphrased from the linked sources. The supply and type labels are Claude's reading of them, made with the outcomes known. Shocks with no entry have no source yet.",
+ "note": "Causes are paraphrased from the linked sources. A second agent labelled 26 of them without being shown the outcomes and agreed on supply for 24. 'disputed' holds its label where it differed. Shocks with no entry have no source yet.",
  "shocks": {
   "1988-10-14": {
    "title": "Hopes of an OPEC deal",
@@ -383,7 +383,8 @@
      "Fortune, 3 April 2025",
      "https://fortune.com/2025/04/03/energy-sector-oil-prices-stocks-outlook/"
     ]
-   ]
+   ],
+   "disputed": "none"
   },
   "2026-03-03": {
    "title": "Strait of Hormuz shuts",
@@ -420,6 +421,33 @@
     [
      "Quartz, 23 July 2026",
      "https://finance.yahoo.com/energy/articles/brent-crude-surges-past-100-133155512.html"
+    ]
+   ],
+   "disputed": "feared"
+  },
+  "2011-05-05": {
+   "title": "Growth worries and fund selling",
+   "supply": "none",
+   "type": "economy",
+   "ev": "direct",
+   "what": "Weak US and German data, a stronger dollar and worries about Chinese tightening hit oil just after silver crashed, and automated selling made the fall worse. The source found no single trigger, and explains the last day, not all five.",
+   "src": [
+    [
+     "Reuters via Fox Business, May 2011",
+     "https://www.foxbusiness.com/markets/special-report-what-really-triggered-oils-greatest-rout"
+    ]
+   ]
+  },
+  "2012-07-03": {
+   "title": "Iran tension and Norway strike",
+   "supply": "feared",
+   "type": "war",
+   "ev": "direct",
+   "what": "Iran's missile tests and a proposal by its lawmakers to block some tankers in the Strait of Hormuz raised fears of lost supply, just as the EU ban on Iranian oil took full effect. A Norwegian oil workers' strike was also slowing shipments, and traders hoped for new economic stimulus. The source explains the last day, not all five.",
+   "src": [
+    [
+     "Fox Business, July 2012",
+     "https://www.foxbusiness.com/markets/oil-soars-4-amid-supply-fears"
     ]
    ]
   }

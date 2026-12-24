@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Shock Desk</title>
+<meta name="claude:search" content="Shock Desk is a daily dashboard that forecasts how much the oil price will swing over the next five trading days and keeps score of itself. It shows a Brent oil price chart with past price shocks marked, ship traffic through the Strait of Hormuz, a table of what followed each shock, a forecast log and the health of each data source. Stone and brick-red newspaper look. Also: oil risk tracker, geopolitical risk monitor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#221f1c);--ink:light-dark(#14110f,#f3efe9);--soft:light-dark(#5d5650,#b3aaa0);--line:light-dark(#cfc9c1,#3d3833);--red:light-dark(#c8371e,#f0694f);--band:light-dark(#14110f,#0c0b0a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em;max-width:19ch;text-wrap:balance}
+h2{font-size:clamp(22px,3vw,30px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+p{margin:0 0 12px;max-width:66ch}.soft{color:var(--soft)}small,.sm{font-size:14px}
+b.n{display:block;font-size:clamp(30px,4.6vw,46px);line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.panel{background:var(--panel);padding:clamp(16px,2.6vw,28px)}
+button{font:inherit;min-height:44px;padding:0 16px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:500;color:var(--soft);font-size:14px}
+th,td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 9em}.stack td::before{content:attr(data-l);float:left;width:8.5em;margin-left:-9em;color:var(--soft)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>#beat{background:var(--band);color:#f3efe9}#beat .w{padding-block:12px;display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px}#beat i{font-style:normal;color:#ff9a84}
+.top{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-bottom:12px}.bar div{display:flex}.bar button+button{border-left:0}
+#plot{position:relative}#plot svg{display:block;width:100%;height:clamp(260px,42vw,400px);touch-action:pan-y}#tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;font-size:14px;white-space:nowrap}</style>
+<div id="beat"><div class="w"><strong>Shock Desk</strong><span id="when" role="status">Loading…</span><span id="health"></span></div></div>
+<main><section class="w top"><div><h1 id="head">Loading today's reading</h1><p id="sub" class="soft"></p></div>
+<div class="figs" id="figs"></div>
+<div class="panel"><div class="bar"><div><h2 id="ct">Brent oil, dollars a barrel</h2></div><div id="rng"><button id="r1" data-r="1" aria-pressed="true">1 year</button><button id="r5" data-r="5" aria-pressed="false">5 years</button><button id="r0" data-r="0" aria-pressed="false">All</button></div></div>
+<div id="plot"><svg id="svg" role="img" aria-label="Brent oil price with past shocks marked"></svg><div id="tip" hidden></div></div><p class="soft sm" style="margin:10px 0 0">Red dots mark shocks: five-day moves at least three times larger than normal for the year before.</p></div></section>
+<style>.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;padding-top:0}.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}.row i{height:16px;background:var(--ink);display:block;min-width:2px;border-radius:0 3px 3px 0}.row.hot i{background:var(--red)}.row span:last-child{text-align:right;font-variant-numeric:tabular-nums}</style>
+<section class="w two"><div class="panel"><h2>Ships through Hormuz</h2><div id="hz"></div></div>
+<div class="panel"><h2>Is the forecast any good?</h2><div id="score"></div></div></section>
+<section class="w" style="padding-top:0"><div class="panel"><h2>What followed each shock</h2><p id="sh"></p><table class="stack" id="shocks"></table><p style="margin:16px 0 0"><button id="more">Show all shocks</button></p></div></section>
+<section class="w" style="padding-top:0"><div class="panel"><h2>Forecast log</h2><p>One forecast every five trading days. Each is saved before its result is known to the model and is never edited.</p><table class="stack" id="log"></table></div></section>
+<section class="w" style="padding-top:0"><div class="panel"><h2>Data health</h2><table class="stack" id="src"></table></div>
+<p class="soft sm" style="margin-top:20px">A research project, not investment advice. It forecasts the size of price swings, never their direction. Oil, currency and VIX data: the open datasets project on GitHub. Ship data: IMF PortWatch.</p></section></main>
+<script>{
+const $=i=>document.getElementById(i),E=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),day=v=>v/Math.sqrt(252),pc=(v,d=1)=>(+v).toFixed(d)+'%';
+const D=s=>new Date(s+'T12:00:00'),fd=s=>s?D(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'–';
+const table=(id,h,rs)=>$(id).innerHTML='<thead><tr>'+h.map(x=>`<th>${x}</th>`).join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr>'+r.map((c,i)=>`<td data-l="${h[i]}">${c}</td>`).join('')+'</tr>').join('')+'</tbody>';
+let S,R=1,pts=[],geo;
+function draw(){if(!S)return;const s=$('svg'),W=s.clientWidth,H=s.clientHeight,l=40,r=14,t=26,b=26;
+ const all=R===1?S.daily:S.weekly,cut=R?new Date(D(all.at(-1)[0])-R*365.25*864e5):new Date(0);
+ pts=all.map(([d,v])=>[D(d),v,d]).filter(p=>p[0]>=cut);
+ const x0=+pts[0][0],x1=+pts.at(-1)[0],step=Math.max(...pts.map(p=>p[1]))>120?40:20,top=Math.ceil(Math.max(...pts.map(p=>p[1]))/step)*step;
+ const X=d=>l+(d-x0)/(x1-x0)*(W-l-r),Y=v=>H-b-v/top*(H-t-b);geo={X,Y,W,H,b,t};
+ let o='';for(let v=0;v<=top;v+=step)o+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="0" y="${Y(v)+5}" font-size="13" fill="var(--soft)">${v}</text>`;
+ const n=W<520?3:5;for(let i=0;i<=n;i++){const d=new Date(x0+(x1-x0)*i/n);o+=`<text x="${X(d)}" y="${H-5}" font-size="13" fill="var(--soft)" text-anchor="${i?i===n?'end':'middle':'start'}">${d.toLocaleDateString('en-GB',R===1?{month:'short',year:'2-digit'}:{year:'numeric'})}</text>`}
+ o+=`<path d="M${pts.map(p=>X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('L')}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>`;
+ S.shocks.filter(k=>D(k.date)>=x0).forEach((k,i)=>{const x=X(D(k.date)),y=Y(k.brent);const ly=H-b-10;if(R===1)o+=`<line x1="${x}" x2="${x}" y1="${y}" y2="${ly-14}" stroke="var(--red)"/>`;
+  o+=`<circle cx="${x}" cy="${y}" r="5.5" fill="var(--red)" stroke="var(--panel)" stroke-width="2"/>`;
+  if(R===1){const m=(k.move_5d_pct>0?'+':'')+k.move_5d_pct.toFixed(0)+'%',e=x>W-30?'end':x<30?'start':'middle';o+=`<text x="${x}" y="${ly}" font-size="14" font-weight="700" fill="var(--ink)" stroke="var(--panel)" stroke-width="4" paint-order="stroke" text-anchor="${e}">${m}</text>`}});
+ s.innerHTML=o+'<g id="cur"></g>'}
+$('svg').addEventListener('pointermove',e=>{if(!geo)return;const bx=$('svg').getBoundingClientRect(),mx=e.clientX-bx.left;let p=pts[0];for(const q of pts)if(Math.abs(geo.X(q[0])-mx)<Math.abs(geo.X(p[0])-mx))p=q;
+ const x=geo.X(p[0]);$('cur').innerHTML=`<line x1="${x}" x2="${x}" y1="${geo.t}" y2="${geo.H-geo.b}" stroke="var(--soft)"/><circle cx="${x}" cy="${geo.Y(p[1])}" r="4" fill="var(--ink)"/>`;
+ const t=$('tip');t.hidden=false;t.textContent=fd(p[2])+'  $'+p[1].toFixed(2);t.style.left=Math.max(0,Math.min(geo.W-t.offsetWidth,x-t.offsetWidth/2))+'px'});
+$('svg').addEventListener('pointerleave',()=>{$('tip').hidden=true;$('cur')&&($('cur').innerHTML='')});
+$('rng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;R=+b.dataset.r;for(const x of $('rng').children)x.setAttribute('aria-pressed',x===b);draw()});
+let full=false;function shocks(){const s=[...S.shocks].reverse();table('shocks',['Date','Five-day move','Move left after 120 days','Verdict'],(full?s:s.slice(0,6)).map(k=>[fd(k.date),(k.move_5d_pct>0?'+':'')+pc(k.move_5d_pct),k.kept_after_120d==null?'–':k.kept_after_120d<0?'None: reversed':k.kept_after_120d>1?'All, and it grew':Math.round(k.kept_after_120d*100)+'%',k.path==='open'?'Too early to say':k.path==='lasted'?'<strong>Lasted</strong>':'Faded']));$('more').textContent=full?'Show recent shocks':'Show all '+s.length+' shocks'}
+$('more').onclick=()=>{full=!full;shocks()};
+function beat(){const h=(Date.now()-new Date(S.updated))/36e5,late=h>48;$('when').innerHTML=(late?'<i>Not updating. </i>':'')+'Last update '+E(new Date(S.updated).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))+' by '+E(S.run_by)}
+function show(d){S=d;beat();const n=S.now,f=day(n.forecast),u=day(n.usual),m=day(n.no_change),ok=S.sources.filter(s=>s.ok).length;
+ $('health').innerHTML=ok===S.sources.length?`All ${ok} sources working`:`<i>${S.sources.length-ok} of ${S.sources.length} sources need attention</i>`;
+ $('head').textContent=(n.forecast>n.usual*1.25?'Oil is still jumpy':n.forecast<n.usual*.8?'Oil is unusually calm':'Oil is moving normally')+`: expect about ${pc(f)} a day`;
+ $('sub').textContent=`That is the typical daily move forecast for the five trading days after ${fd(n.data_date)}. The usual figure is ${pc(u)}, and the past month averaged ${pc(m)}.`;
+ const ch=100*(S.price.last/S.price.month_ago-1);
+ $('figs').innerHTML=[['$'+S.price.last.toFixed(2),`Brent on ${fd(S.price.date)}, ${Math.abs(ch)<1?'little changed':(ch>0?'up ':'down ')+pc(Math.abs(ch),0)} in a month`],[day(n.lo80).toFixed(1)+'–'+pc(day(n.hi80)),'likely range for the daily move, 8 times in 10'],...(S.hormuz?[[S.hormuz.recent,`ships a day through Hormuz${S.hormuz.normal?', normally about '+Math.round(S.hormuz.normal):''}`]]:[])].map(([a,b])=>`<div><b class="n">${E(a)}</b><span class="soft">${E(b)}</span></div>`).join('');
+ const z=S.hormuz;if(z){const mo=(z.months||[]).slice(-14),mx=Math.max(z.normal||0,...mo.map(q=>q[1]),1),line=(l,v,c='')=>`<div class="row ${c}"><span>${E(l)}</span><i style="width:${v/mx*100}%"></i><span>${E(Math.round(v))}</span></div>`;
+  $('hz').innerHTML=`<p>Average ships a day, up to ${fd(z.through)}.</p>`+(mo.length?mo.map(q=>line(D(q[0]+'-01').toLocaleDateString('en-GB',{month:'short',year:'numeric'}),q[1])).join(''):(z.normal?line('Normal',z.normal):''))+line(`Last ${z.days} days`,z.recent,'hot')+`<p class="soft sm" style="margin-top:14px">This feed counts ships by their radio signal. Many now sail with it off, so the true number is higher. ${E(z.note||'')}</p>`}
+ else $('hz').innerHTML='<p>No reading today. The other sources are unaffected.</p>';
+ const r=S.replay,L=S.live;$('score').innerHTML=`<b class="n">${pc(r.cut)} less error</b><p>than assuming next week will be like last month, replayed over ${r.weeks.toLocaleString('en-GB')} weeks since ${r.first}. Each forecast used only earlier data.</p><b class="n">${L.settled} live</b><p style="margin:0">${L.settled?`results so far, ${L.in_range} inside the likely range. Average error ${L.err_model.toFixed(2)}, against ${L.err_no_change.toFixed(2)} for last month's figure.`:'results so far. The first forecast is logged and waiting. Proving skill live takes well over 100 results.'}</p>`;
+ const c=S.shocks.filter(k=>k.path!=='open');$('sh').textContent=`${c.filter(k=>k.path==='faded').length} of ${c.length} shocks since 1988 had lost more than half their move after 120 trading days (about six months).`;shocks();
+ table('log',['From','Forecast daily move','Likely range','What happened','Result'],S.log.map(g=>[fd(g.data_date),pc(day(g.forecast)),pc(day(g.lo80))+' to '+pc(day(g.hi80)),g.actual?pc(day(g.actual)):'Waiting',g.actual?(+g.err_model<+g.err_no_change?'Beat':'Lost to')+' last month’s figure':'–']));
+ table('src',['Source','Data up to','Status'],S.sources.map(s=>[E(s.name),fd(s.through),s.ok?'Working':'<strong style="color:var(--red)">'+(s.error?'Could not be read':'Out of date')+'</strong>'+(s.note?'<br><span class="soft sm">'+E(s.note)+'</span>':'')]));draw()}
+const ro=new ResizeObserver(draw);ro.observe($('svg'));setInterval(()=>S&&beat(),6e4);
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(show).catch(()=>{$('when').textContent='Could not load the data';$('head').textContent='The data file did not load';$('sub').textContent='Refresh the page, or check that the daily job has run once.'});
+}</script></body></html>

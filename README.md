@@ -1,1 +1,23 @@
-# shock-desk
+# Shock Desk
+
+A free, self-updating page that forecasts how much oil will swing over the next five trading days, and keeps score of itself.
+
+## Setup (once)
+1. Create a **public** repository and add these files, keeping the folders.
+2. Settings > Pages > Source: **GitHub Actions**.
+3. Actions > Daily update > **Run workflow**. After that it runs every morning (scheduled for 07:53 India time; GitHub can start late).
+
+## Is it working?
+- The page's top bar shows the last update and turns to "Not updating" after 48 hours.
+- `docs/status.json` holds the same facts for a program, or Claude, to read.
+- The Actions tab shows a green tick or a red cross for each day.
+
+## Files
+- `update.py` the daily job. `shock_desk.py` the model and its replay test.
+- `data/forecasts.csv` and `data/outcomes.csv` are only ever added to. Git history shows any edit.
+- `data/seen.csv` records when each price was first seen, so later tests cannot use revised data.
+
+## Limits
+- It forecasts the size of price swings, not direction. Research only, not investment advice.
+- Prices arrive a day or more late, so part of each five-day window may have passed when the forecast is logged (`lag_days`).
+- Hormuz ship counts come from radio signals and miss ships that switch them off. They are shown, not yet used by the model.

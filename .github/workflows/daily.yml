@@ -23,6 +23,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - run: python get_brent.py
+        continue-on-error: true
       - run: python update.py
       - name: Map data
         run: python map_data.py

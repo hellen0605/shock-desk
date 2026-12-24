@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:58:26+00:00",
+ "updated": "2026-12-24T23:09:14+00:00",
  "sources": [
   {
    "name": "Brent oil price",
@@ -45,7 +45,7 @@
  "hormuz": {
   "through": "2026-12-20",
   "recent": 3.7,
-  "normal": 85.5
+  "normal": 92.9
  },
  "forecasts": 1,
  "settled": 0

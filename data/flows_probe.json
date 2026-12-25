@@ -1,0 +1,68 @@
+{
+ "participant_oi_24dec": {
+  "error": "TimeoutError  The read operation timed out"
+ },
+ "participant_oi_19mar": {
+  "error": "TimeoutError  The read operation timed out"
+ },
+ "participant_oi_18mar": {
+  "error": "TimeoutError  The read operation timed out"
+ },
+ "participant_vol_24dec": {
+  "error": "TimeoutError  The read operation timed out"
+ },
+ "bulk": {
+  "error": "TimeoutError  The read operation timed out"
+ },
+ "block": {
+  "error": "TimeoutError  The read operation timed out"
+ },
+ "nse_fiidii": {
+  "error": "TimeoutError  The read operation timed out"
+ },
+ "nsdl_latest": {
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "size": 59055,
+  "head": "\r\n\r\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head><title>\r\n\tLatest (Daily Trends in FPI Investments)\r\n</title>\r\n    <script type=\"text/javascript\">\r\n\r\n        function PrintData() {\r\n\r\n            var prtGrid = document.getElementById('rpt');\r\n\r\n            prtGrid.border = 1;\r\n\r\n            var prtwin = window.open('', 'PrintGridViewData', 'left=100,top=100,width=1000,height=1000,tollbar=0,scrollbars=1,status=0,resizable=1');\r\n\r\n            prtwin.document.write(prtGrid.outerHTML);\r\n\r\n            prtwin.document.close();\r\n\r\n            prtwin.focus();\r\n\r\n            prtwin.print();\r\n\r\n            prtwin.close();\r\n\r\n        }\r\n\r\n    </script>\r\n    <script type=\"text/javascript\">\r\n        function ExportDIVtoExcel() {\r\n            var html = '';\r\n            html += $(\"#rpt\").html();\r\n            html = $.trim(html);\r\n            html = html.replace(/>/g, '&gt;');\r\n            html = html.replace(/</g, '&lt;');\r\n            $(\"input[id$='HdnValexceldata']\").val(html);\r\n        }\r\n    </script>\r\n    \r\n    <script src=\"https://www.fpi.nsdl.co.in/web/Scripts/jquery-3.5.1.js?20180306\" type=\"text/javascript\"></script>    \r\n</head>\r\n<body>\r\n    <link href=\"https://www.fpi.nsdl.co.in/web/Css/nsdl.css?ref=20180306\" rel=\"stylesheet\" />\r\n\r\n    <script type=\"text/javascript\">\r\n        function fiiNote() {\r\n            //var popupwindow = new window.open(\"FIINo"
+ },
+ "nsdl_monthly": {
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "size": 290974,
+  "head": "\r\n\r\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head><title>\r\n\tCurrent Month (Trends in FPI/FII Investments)\r\n</title>\r\n    <script type=\"text/javascript\">\r\n\r\n        function PrintData() {\r\n\r\n            var prtGrid = document.getElementById('rpt');\r\n\r\n            prtGrid.border = 1;\r\n\r\n            var prtwin = window.open('', 'PrintGridViewData', 'left=100,top=100,width=1000,height=1000,tollbar=0,scrollbars=1,status=0,resizable=1');\r\n\r\n            prtwin.document.write(prtGrid.outerHTML);\r\n\r\n            prtwin.document.close();\r\n\r\n            prtwin.focus();\r\n\r\n            prtwin.print();\r\n\r\n            prtwin.close();\r\n\r\n        }\r\n\r\n    </script>\r\n    <script type=\"text/javascript\">\r\n        function ExportDIVtoExcel() {\r\n            var html = '';\r\n            html += $(\"#rpt\").html();\r\n            html = $.trim(html);\r\n            html = html.replace(/>/g, '&gt;');\r\n            html = html.replace(/</g, '&lt;');\r\n            $(\"input[id$='HdnValexceldata']\").val(html);\r\n        }\r\n\r\n        function fiiNote() {\r\n            //var popupwindow = new window.open(\"FIINote.html\");\r\n            //popupwindow.resizeTo(600, 400);\r\n\r\n            var left = (screen.width / 2) - (600 / 2);\r\n            var top = (screen.height / 2) - (400 / 2);\r\n\r\n            popupWindow = window.open('FIINote.htm', 'popUpWindow', 'height=400,width=600,top=' + top + ',left"
+ },
+ "nsdl_sector": {
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "size": 95554,
+  "head": "\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" /><title>\r\n\tNSDL : Fortnightly Sector-wise FPI Investment data\r\n</title>\n    \n    \n    <script src=\"https://www.fpi.nsdl.co.in/web/Scripts/jquery-3.5.1.js?20180306\" type=\"text/javascript\"></script>    \n\n    \n    <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-178257146-1\"></script>\n<script type=\"text/javascript\">\n    window.dataLayer = window.dataLayer || [];\n    function gtag() { dataLayer.push(arguments); }\n    gtag('js', new Date());\n\n    gtag('config', 'UA-178257146-1');\n</script>\n    \n\n    <script type=\"text/javascript\">\n        function NewWindow(mypage, myname, w, h, scroll, pos) {\n            if (pos == \"center\") {\n                LeftPosition = (screen.width) ? (screen.width - w) / 2 : 100;\n                TopPosition = (screen.height) ? (screen.height - h) / 2 : 100;\n            }\n            settings = 'height=' + h + ',width=' + w + ',top=' + TopPosition + ',left=' + LeftPosition + ',scrollbars=' + scroll + ',resizable=no';\n            win = window.open(mypage, myname, settings);\n            if (win.focus) {\n                win.focus();\n            }\n        }\n    </script>\n    <style type=\"text/css\">\n        #li li {\n            padding: 5px;\n            background-color: #FFFFFF;\n            list-style: cir"
+ },
+ "sebi_fpi": {
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "size": 8203,
+  "head": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n<meta charset=\"utf-8\"/>\n    <meta name=\"lang\" content=\"en\" />\r\n<title>SEBI | Foreign Portfolio Investors Investments</title>\n    <meta name=\"title\" content=\"SEBI | Foreign Portfolio Investors Investments\" />\n    <meta name=\"description\" content=\"Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto\" />\n    <meta name=\"keywords\" content=\"Securities and Exchange Board of India, SEBI\" />\r\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=11,chrome=1\">\r\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\r\n<link rel=\"shortcut icon\" href=\"../images/icons/sebi-icon.png\" type=\"text/css\" media=\"all\" />\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\" />\r\n<link rel=\"stylesheet\" href=\"../fonts/fonts.css\" type=\"text/css\" />\r\n<link rel=\"stylesheet\" href=\"../css/reset.css\" type=\"text/css\" media=\"all\" />\r\n<link rel=\"stylesheet\" href=\"../css/style.css\" type=\"text/css\" media=\"all\" />\r\n<link rel=\"stylesheet\" href=\"../css/modal.css\" type=\"text/css\" />\r\n<link rel=\"stylesheet\" href=\"../css/bootstrap.min1.css\" type=\"text/css\" media=\"all\" />\r\n<link rel=\"stylesheet\" href=\"../css/webslidemenu.css\" type=\"text/css\" media=\"all\" />\r\n<link rel=\"stylesheet\" href=\"../css/responsive.css\" type=\"text/css\" media=\"all\" />\r\n<script type=\"text/javascript\" src=\""
+ },
+ "sebi_mf": {
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "size": 44106,
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\"/>\n        <meta name=\"lang\" content=\"en\" />\n        <title>Securities and Exchange Board of India</title>\n        <link rel=\"shortcut icon\" href=\"../../images/icons/sebi-icon.png\" type=\"text/css\" media=\"all\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\" />\n        <meta content=\"width=device-width, initial-scale=1\" name=\"viewport\" />\n        <!--<link rel=\"stylesheet\" href=\"https://www.sebi.gov.in/fonts/fonts.css\" type=\"text/css\" />-->\n        <link rel=\"stylesheet\" href=\"../../fonts/fonts.css\" type=\"text/css\" />          \n        <!--[if IE 7]><link rel=\"stylesheet\" href=\"css/ie7.css\" type=\"text/css\" media=\"all\" /><![endif]-->\n        <!-- Javascript\n        ================================================== -->  \n        <!--[if lt IE 9]>\n                <script src=\"js/html5.js\"></script>\n                <script src=\"js/css3-mediaqueries.js\"></script>\n                <link rel=\"stylesheet\" href=\"css/ie7.css\" type=\"text/css\" media=\"all\" />\n        <![endif]-->        \n\n        <link rel=\"stylesheet\" href=\"../../css/date_picker2.css\" type=\"text/css\" media=\"all\" />\n        <link rel=\"stylesheet\" href=\"../../css/bootstrap-datepicker/css/bootstrap-datepicker3.min.css\" type=\"text/css\" media=\"all\" />\n        <link rel=\"stylesheet\" href=\"../../css/reset.css\" type=\"text/css\" media=\"all\" />\n        <link rel=\"stylesheet\" href=\"../../css/style.css\" type=\"text/cs"
+ },
+ "bse_bulk": {
+  "status": 200,
+  "type": "text/html",
+  "size": 16612,
+  "head": "<!DOCTYPE html><html lang=\"en\" data-critters-container=\"\"><head>\n    <meta charset=\"utf-8\">\n    <title>\n      LIVE Stock/Share Market | Indian Stock/Share Market LIVE | BSE SENSEX | BSE (formerly Bombay Stock\n      Exchange)\n    </title>\n    <meta name=\"description\" content=\"BSE SENSEX - India's Index the World Tracks. Get live BSE SENSEX quotes. BSE Sensex Heat Map a great tool to track BSE SENSEX stocks. Gainers, losers, volume toppers in BSE SENSEX Stocks. Corporate announcements of BSE SENSEX stocks, Share Market Today | Share Market Live updates. Share Market Live Charts, News, Analysis, IPO News and more. Click here to stay updated and invest wisely!Get all the latest share market and India stock market news and updates on bseindia.com\">\n    <meta name=\"keywords\" content=\"BSE SENSEX, BSE SENSEX Value, BSE SENSEX Heat Map, BSE SENSEX movers, BSE SENSEX volume toppers, BSE SENSEX derivatives, BSE SENSEX F&amp;,O, BSE SENSEX ETFs, BSE SENSEX announcements, BSE SENSEX chart, BSE SENSEX graph, BSE SENSEX performance, BSE SENSEX ups &amp;, downs, BSE SENSEX Market Capitalization, bombay stock exchange, live market watch, Indian stock market, bse, sensex, stock exchange, stock market.\">\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta name=\"csp-nonce\" content=\"\">\n    <!-- Don't need this here as we manage the CSP from IIS's web.config. Having a csp both here and there can cause clashes and unwanted behaviour -->\n    <!-- <m"
+ },
+ "cdsl_fpi": {
+  "error": "HTTPError 403 HTTP Error 403: Forbidden"
+ },
+ "amfi": {
+  "status": 200,
+  "type": "text/plain",
+  "size": 400000,
+  "head": "Scheme Code;ISIN Div Payout/ ISIN Growth;ISIN Div Reinvestment;Scheme Name;Plan;Option;Net Asset Value;Date\r\n \r\nOpen Ended Schemes(Children’s Fund - Childrens' Fund)\r\n \r\nAxis Mutual Fund\r\n \r\n135762;INF846K01WO1;-;Axis Children's Fund;Direct Plan;Growth Option;31.4089;24-Dec-2026\r\n135765;INF846K01WP8;-;Axis Children's Fund;Direct Plan;IDCW Option;28.9332;24-Dec-2026\r\n135759;INF846K01WJ1;-;Axis Children's Fund;Regular Plan;Growth Option;27.2851;24-Dec-2026\r\n135760;INF846K01WK9;-;Axis Children's Fund;Regular Plan;IDCW Option;25.1727;24-Dec-2026\r\n135764;INF846K01WR4;-;Axis Children's Fund;Direct Plan;Growth Option;32.0095;24-Dec-2026\r\n135763;INF846K01WS2;INF846K01WQ6;Axis Children's Fund;Direct Plan;IDCW Option;28.9879;24-Dec-2026\r\n135766;INF846K01WM5;-;Axis Children's Fund;Regular Plan;Growth Option;27.2817;24-Dec-2026\r\n135761;INF846K01WN3;INF846K01WL7;Axis Children's Fund;Regular Plan;IDCW Option;25.1499;24-Dec-2026\r\n \r\nOpen Ended Schemes(Debt Scheme - Banking and PSU Fund)\r\n \r\nFranklin Templeton Mutual Fund\r\n \r\n129008;INF090I01KR8;-;Franklin India Banking & PSU Debt Fund;Direct Plan;Growth;25.5361;24-Dec-2026\r\n129006;INF090I01KO5;-;Franklin India Banking & PSU Debt Fund;Regular Plan;Growth;24.3387;24-Dec-2026\r\n129009;INF090I01KS6;INF090I01KT4;Franklin India Banking & PSU Debt Fund;Direct Plan;IDCW;11.3802;24-Dec-2026\r\n129007;INF090I01KP2;INF090I01KQ0;Franklin India Banking & PSU Debt Fund;Regular Plan;IDCW;10.7694;24-Dec-2026\r\n \r\nHDFC Mutual Fund\r\n \r\n128628;INF179KA1JC4;-;HD"
+ }
+}

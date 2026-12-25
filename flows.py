@@ -33,24 +33,43 @@ def daily():
     return a
 def sectors():
     have = {r["to"] for r in read(SEC)}; opts = re.findall(r'<option[^>]*value="~/([^"]*FIIInvestSector_([A-Za-z]+)(\d\d)(\d{4})\.html)"', get(NSDL+"Reports/FPI_Fortnightly_Selection.aspx"))[:KEEP]; got = 0
+    assert opts, "no fortnights listed"; newest = opts[0]
     for path, m, d, y in reversed(opts):
         to = f"{y}-{MON[m[:3].lower()]:02d}-{d}"
-        if to in have: continue
+        if to in have and (path, m, d, y) != newest: continue      # the newest page is read again each time, to check the saved copy
         T = [c for c in rows(get(NSDL+path))]; head = next(c for c in T if any("AUC as on" in x for x in c)); assert "Net Investment" in head[4], head      # block 5 of 8 is this fortnight in rupees, shares first
+        sub = next(c for c in T if c[0] == "Sr. No."); unit = next(c for c in T if "IN INR Cr." in c)
+        assert len(sub) == 98 and sub[50] == sub[74] == "Equity" and unit[6] == unit[8] == "IN INR Cr.", f"columns moved: {len(sub)}"
+        assert f"-{d}, {y}" in head[4] and f"{d}, {y}" in head[5] and m[:3].lower() in head[4].lower(), "wrong period"
         new = [dict(to=to, sector=re.sub(r"\s+", " ", c[1]), net_crore=int(num(c[50])), held_crore=int(num(c[74]))) for c in T if len(c) > 80 and c[0].isdigit()]
         tot = next((c for c in T if len(c) > 80 and any("total" in x.lower() for x in c[:2])), None)
-        if tot: assert abs(sum(r["net_crore"] for r in new)-num(tot[50])) <= 60, (to, sum(r["net_crore"] for r in new), tot[50])
-        assert len(new) >= 20, (to, len(new)); add(SEC, ["to", "sector", "net_crore", "held_crore"], new); got += 1; time.sleep(1.2)
+        assert tot, "no total row"; assert abs(sum(r["net_crore"] for r in new)-num(tot[50])) <= 60, (to, sum(r["net_crore"] for r in new), tot[50])
+        assert len(new) >= 20, (to, len(new))
+        if to in have:
+            old = {r["sector"]: r["net_crore"] for r in read(SEC) if r["to"] == to}; assert old == {r["sector"]: str(r["net_crore"]) for r in new}, f"{to} no longer matches the saved copy"; continue
+        add(SEC, ["to", "sector", "net_crore", "held_crore"], new); got += 1; time.sleep(1.2)
     return got
+def month():
+    """This month's foreign money in shares: bought on the market, and put into new issues. NSDL dates trades by the day they are reported, usually the next working day."""
+    day = kind = None; ex = pr = 0.0
+    for c in rows(get(NSDL+"Reports/Monthly.aspx")):
+        if re.match(r"\d\d-[A-Za-z]{3}-\d{4}$", c[0]): day, kind, c = c[0], c[1], c[1:]
+        elif c[0] in ("Equity", "Hybrid") or c[0].startswith("Debt-") or c[0] in ("Mutual Funds", "AIFs"): kind = c[0]
+        if day and kind == "Equity" and "Equity schemes" not in c:
+            if c[0] == "Equity" and c[1] == "Stock Exchange": ex += num(c[4])
+            elif c[0].startswith("Primary market"): pr += num(c[3])
+    assert day, "no daily rows"; return dict(through=datetime.strptime(day, "%d-%b-%Y").date().isoformat(), market=round(ex), new_issues=round(pr))
 def main():
-    src = []
+    src, mon = [], None
     for n, f in (("Daily foreign and domestic funds, MSE", daily), ("Foreign buying by sector, NSDL", sectors)):
         try: src.append(dict(name=n, ok=True, note=str(f())))
         except Exception as e: src.append(dict(name=n, ok=False, error=f"{type(e).__name__} {str(e)[:120]}"))
+    try: mon = month(); src.append(dict(name="Foreign buying this month, NSDL", ok=True, note=str(mon)))
+    except Exception as e: src.append(dict(name="Foreign buying this month, NSDL", ok=False, error=f"{type(e).__name__} {str(e)[:120]}"))
     D = sorted(read(DAY), key=lambda r: r["date"]); P = {}
     for r in read(SEC): P.setdefault(r["to"], {})[r["sector"]] = [int(r["net_crore"]), int(r["held_crore"])]
     v = lambda x: round(float(x), 2) if x not in ("", None) else None
     json.dump(dict(made=datetime.now(timezone.utc).isoformat(timespec="seconds"), days=[dict(date=r["date"], fii=v(r["fii_net_crore"]), dii=v(r["dii_net_crore"])) for r in D][-250:],
-                   fortnights=[dict(to=t, sectors=[dict(n=s, net=a, held=b) for s, (a, b) in sorted(P[t].items(), key=lambda z: -z[1][0])]) for t in sorted(P)], sources=src), open("docs/flows.json", "w"), separators=(",", ":"), ensure_ascii=False)
+                   month=mon, fortnights=[dict(to=t, sectors=[dict(n=s, net=a, held=b) for s, (a, b) in sorted(P[t].items(), key=lambda z: -z[1][0])]) for t in sorted(P)], sources=src), open("docs/flows.json", "w"), separators=(",", ":"), ensure_ascii=False)
     print(src, len(D), len(P))
 if __name__ == "__main__": main()

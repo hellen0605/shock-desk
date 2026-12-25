@@ -11,10 +11,8 @@ def rows(t):
         if any(c): out.append([x[:60] for x in c][:40])
     return out
 out = {}
-for k, u in {"latest": N+"Reports/Latest.aspx", "monthly": N+"Reports/Monthly.aspx", "yearwise": N+"Reports/Yearwise.aspx?RptType=6", "msei": "https://www.msei.in/downloads/equity-reports/fii-dii-activities", "sebi_mf": "https://www.sebi.gov.in/statistics/mutual-fund/deployment-of-funds-by-all-mutual-funds.html",
-             "bse_part": "https://www.bseindia.com/markets/Derivatives/DeriReports/DeriMarketDisclosures.aspx", "sel": N+"Reports/FPI_Fortnightly_Selection.aspx"}.items():
-    try:
-        t = get(u); out[k] = dict(size=len(t), rows=rows(t)[:70], links=sorted(set(re.findall(r"""(?:href|value)=["']([^"']*(?:ortnight|StaticReports|2026)[^"']*)""", t)))[:40])
-        if k == "sel": out[k]["options"] = re.findall(r"<option[^>]*value=\"([^\"]*)\"[^>]*>([^<]*)", t)[:12]
+for k in ("Dec152026", "Mar312026", "Mar152026", "Jan152025"):
+    try: t = get(N+f"StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_{k}.html"); r = rows(t); out[k] = dict(size=len(t), rows=r[:9]+r[-4:], n=len(r), widths=[len(x) for x in r], spans=re.findall(r"<t[dh][^>]*(?:colspan|rowspan)[^>]*>", t)[:20])
     except Exception as e: out[k] = dict(error=f"{type(e).__name__} {str(e)[:90]}")
+t = get(N+"Reports/FPI_Fortnightly_Selection.aspx"); out["options"] = re.findall(r"<option[^>]*value=\"([^\"]*)\"[^>]*>([^<]*)", t)[:60]
 json.dump(out, open("data/flows_probe.json", "w"), indent=0, ensure_ascii=False)

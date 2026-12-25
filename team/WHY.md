@@ -23,7 +23,7 @@ The owner's method: when the Nifty or oil makes a big move, ask why, then ask wh
 | Was it the world? | `data/clock.csv`: oil, US share futures, US bonds and the rupee over the same hours, one Mumbai close to the next, and Asian markets at their own earlier close | Closing prices from other countries are hours too early or too late |
 | Which part of India? | Sector columns in `data/clock.csv` | A sector can fall without moving the Nifty |
 | Who sold? | `data/flows.csv` by day, `docs/flows.json` by sector and fortnight | Net totals hide big sellers. A day has no sector and a fortnight has no day |
-| What set oil off? | Dated news reports from that day | One side's claim is only a claim |
+| What set oil off? | Dated news reports from that day, and `data/attacks.csv`: official UKMTO reports of attacks on ships, with times in UTC | One side's claim is only a claim. An attack report is a clue, not a cause: check that oil moved after it. Some rows are updates of an earlier report, some were reported late, and a quiet log does not mean a quiet Gulf |
 | Is the cause real? | The reverse case: did it undo itself when the cause was removed? | World shares usually move too. Do not pick comparison days that suit the story: check them all |
 
 ## Verdicts

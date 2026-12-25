@@ -20,7 +20,7 @@ def yahoo(s):
         d = day(at)
         if reg.get("start", 0) <= now < reg.get("end", 0): x = x[x.index < day(int(now))]; live = float(p) if d == day(int(now)) else None
         elif d >= x.index[-1]: x[d] = float(p)
-    x = x[x.index.dayofweek < 5]; x.attrs["live"] = live; return x
+    x = x[x.index.dayofweek < 5]; x.attrs["live"] = live; x.attrs["live_day"] = day(int(now)); return x
 def study(S, sh):
     """Change from 5 weekdays before the shock date, when the oil move began, to 20 weekdays after it, against every other day.
     'median' is the typical case, 'mean' is pulled about by a few extreme ones. 'after' is the median from the shock date only. World is cut to the Nifty's years so they compare."""

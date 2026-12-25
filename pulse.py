@@ -65,10 +65,11 @@ def split(S):
 def swap_test(S):
     """Idea 3: India is a shelter from the AI boom, so the Nifty moves opposite to Taiwan's chip-heavy market.
     'before' and 'then' describe the data that suggested the idea, up to 24 December 2026. Only sessions after that can test it.
-    Pass rule for the new sessions: at least 60 of them, with a daily correlation below zero. Days when either market was shut are left out."""
+    Pass rule, scored once: over the first 60 shared sessions after that date, a plain daily correlation of -0.30 or lower,
+    which luck alone gives about 1 time in 100. Days when either market was shut are left out."""
     r = pd.concat([S["Nifty 50"], S["Taiwan Taiex"]], axis=1, join="inner").dropna().pct_change().dropna(); r.columns = ["n", "t"]; c = lambda z: round(float(z.n.corr(z.t)), 2)
     old, new = r[:"2026-12-24"], r["2026-12-25":]; k, j = old.iloc[-60:], old.iloc[-310:-60]; up = k[k.t >= .01]
-    return dict(before=c(j), then=c(k), jumps=len(up), fell=int((up.n < 0).sum()), rose=int((up.n > 0).sum()), new=len(new), new_link=c(new) if len(new) >= 10 else None, verdict=("pass" if c(new) < 0 else "fail") if len(new) >= 60 else "waiting")
+    return dict(before=c(j), then=c(k), jumps=len(up), fell=int((up.n < 0).sum()), rose=int((up.n > 0).sum()), new=min(len(new), 60), new_link=c(new.iloc[:60]) if len(new) >= 10 else None, verdict=("pass" if c(new.iloc[:60]) <= -.3 else "fail") if len(new) >= 60 else "waiting")
 def main():
     S, src = {}, []
     for n, s in SYM.items():
@@ -83,7 +84,7 @@ def main():
     tiles = []
     for n, x in S.items():
         if n == "Oil fund" or len(x) < 30: continue
-        w = x.attrs.get("live"); x = pd.concat([x, pd.Series([w], [x.index[-1]+pd.Timedelta(days=1)])]) if w else x      # an open market shows its price so far
+        w = x.attrs.get("live"); x = pd.concat([x, pd.Series([w], [x.attrs["live_day"]])]) if w else x      # an open market shows its price so far
         p = lambda k: float(x.iloc[-1]/x.iloc[-1-k]-1)*100; q = n == "US 10-year yield"; v = 100*x.pct_change().iloc[-251:-1].std(); y = x.iloc[-30:]
         tiles.append(dict(name=n, last=round(float(x.iloc[-1]), 2), date=str(x.index[-1].date()), open=bool(w), day=round(float(x.iloc[-1]-x.iloc[-2]), 2) if q else round(p(1), 2), week=round(p(5), 1), month=round(p(21), 1), size=round(abs(p(1))/float(v), 1), points=q, note=cn if n == "Brent oil" else None,
                           line=[round(float(100*a/y.iloc[0]), 1) for a in y]))

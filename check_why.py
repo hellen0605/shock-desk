@@ -9,7 +9,7 @@ for c in d["cases"]:
     need(3 <= len(c.get("steps", [])) <= 7, f"{w}: 3 to 7 whys")
     for i, s in enumerate(c.get("steps", []), 1):
         for k in ("q", "a", "place"): need(s.get(k), f"{w} step {i}: {k} is missing")
-        need(len(s.get("a", "").split()) <= 60, f"{w} step {i}: answer over 60 words"); need(s.get("verdict") in ("solid", "likely", "part"), f"{w} step {i}: verdict")
+        need(len(s.get("a", "").split()) <= 60, f"{w} step {i}: answer over 60 words"); need(s.get("verdict") in ("solid", "likely", "part", "no"), f"{w} step {i}: verdict")
         need(isinstance(s.get("loc"), list) and len(s["loc"]) == 2 and abs(s["loc"][0]) <= 180 and abs(s["loc"][1]) <= 90, f"{w} step {i}: loc is [longitude, latitude]")
         need(s.get("src") and all(x[1].startswith("https://") for x in s["src"]), f"{w} step {i}: needs an https source")
         if s.get("test"): need("held" in s and s["held"] in (True, False, None) and s.get("result"), f"{w} step {i}: a test needs held and result")

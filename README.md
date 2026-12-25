@@ -29,6 +29,7 @@ A free, self-updating page that forecasts how much oil will swing over the next 
 - `docs/why.json` holds the chains of whys. `team/WHY.md` explains the method.
 - `pulse.py` builds `docs/pulse.json` (prices, the daily split of the Nifty, headlines). The "Live pulse" job runs it about every half hour.
 
+- `clock.py` builds `data/clock.csv` and `docs/drivers.json`: what oil, US futures, bonds, the rupee and Asia did over the same hours as the Nifty.
 - `flows.py` builds `docs/flows.json`: daily foreign and domestic fund figures, and foreign buying by sector each fortnight.
 
 - `shock_library.json` holds the sourced cause of each shock. Edit it to add or correct one.

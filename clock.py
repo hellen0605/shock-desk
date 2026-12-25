@@ -53,5 +53,5 @@ if __name__ == "__main__":
         S[n] = yahoo(s); time.sleep(.4)
     T, src = table(S)
     for n, x in S.items():
-        if n != "Nifty 50": T[n] = 100*(x.reindex(T.index).pct_change(fill_method=None) if n in ("India VIX", "Banks", "IT", "Auto", "Consumer goods", "Pharma", "Metals", "Real estate", "Energy") else x.reindex(x.index.union(T.index)).ffill().reindex(T.index).pct_change(fill_method=None))      # Asian markets at their own earlier close, over the same dates as the Nifty
+        if n != "Nifty 50": T[n] = 100*(x.reindex(T.index).pct_change(fill_method=None) if n in ("India VIX", "Banks", "IT", "Auto", "Consumer goods", "Pharma", "Metals", "Real estate", "Energy") else x.reindex(x.index.union(T.index)).ffill().reindex(T.index).where(T.index <= x.index[-1]).pct_change(fill_method=None))      # Asian markets at their own earlier close, over the same dates as the Nifty
     T.round(4).to_csv("data/clock.csv"); json.dump(dict(drivers(prepare(T)), sources=src), open("docs/drivers.json", "w"), separators=(",", ":"), allow_nan=False); print(src, T.shape)

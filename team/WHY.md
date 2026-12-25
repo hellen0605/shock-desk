@@ -16,6 +16,16 @@ The owner's method: when the Nifty or oil makes a big move, ask why, then ask wh
 6. **Stop honestly.** Stop where the next why cannot be checked. Do not turn a long chain into a bigger claim: each extra step adds doubt.
 7. **Say what would prove it wrong** in `wrong`, and how sure we are in `sure`.
 
+## Which data answers which why
+| Question | Data | Trap |
+|---|---|---|
+| Is the move unusual? | `size` in `docs/pulse.json` | An ordinary day may have no reason |
+| Was it the world? | `data/clock.csv`: oil, US share futures, US bonds and the rupee over the same hours, one Mumbai close to the next, and Asian markets at their own earlier close | Closing prices from other countries are hours too early or too late |
+| Which part of India? | Sector columns in `data/clock.csv` | A sector can fall without moving the Nifty |
+| Who sold? | `data/flows.csv` by day, `docs/flows.json` by sector and fortnight | Net totals hide big sellers. A day has no sector and a fortnight has no day |
+| What set oil off? | Dated news reports from that day | One side's claim is only a claim |
+| Is the cause real? | The reverse case: did it undo itself when the cause was removed? | World shares usually move too. Do not pick comparison days that suit the story: check them all |
+
 ## Verdicts
 `solid`: several reports or our own data show it. `likely` (shown as "Best guess"): it fits, but is not shown directly. `part`: true, but not enough by itself.
 

@@ -2,7 +2,7 @@
 The CEO keeps this list. Top item first. Move finished items to the bottom with the date.
 
 ## Next
-0. **Researcher, every weekly run.** Open one new case in `docs/why.json`, following `team/WHY.md`. Start with the largest day under `big` in `docs/pulse.json` that has none: 23 March 2026.
+0. **Researcher, every weekly run.** Open one new case in `docs/why.json`, following `team/WHY.md`. Days in the worst 12 with no case yet: 12 May, 23 November, 9 March, 8 October, 24 September and 11 March 2026. Take 23 November first, because none of our suspects was at the scene.
 0. **Statistician.** The India against AI finding (Nifty and Taiwan) is idea 3 in `IDEAS.csv`. `pulse.py` tests it by itself on sessions after 24 December 2026. Do not call it confirmed before 60 of them. December's one new test is used up three times over, so register no new test before February 2027.
 1. **Researcher, milestone 1.** Five shocks still have no source: 1993-09-07, 1996-01-12, 1997-10-03, 1998-06-12, 2000-09-14. Unchecked leads: Oil & Gas Journal archive for 1997 and 1998, and the 1996 and 1998 oil market chronologies. If nothing credible turns up in two runs, leave them as unknown and drop the task.
 2. **Data analyst, milestone 3.** `flows.py` now records official daily figures from 24 December 2026 and two years of foreign buying by sector. Next: a free official source for older daily figures. NSE does not answer our job, so leave it alone. When NSDL posts 16 to 31 December, check whether foreigners sold IT and consumer goods, and update the 24 December chain.
@@ -18,4 +18,5 @@ The CEO keeps this list. Top item first. Move finished items to the bottom with 
 - The 2011 and 2012 causes explain the last day of each move, not all five days.
 
 ## Done
+- 25 Dec 2026: seven chains of whys, and the finding that the Nifty has followed oil since the war (`clock.py`, idea 4).
 - 25 Dec 2026: 28 of 33 shocks sourced. A second agent agreed with 24 of 26 supply labels.

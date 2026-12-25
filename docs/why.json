@@ -70,17 +70,17 @@
      ]
     },
     {
-     "q": "Why did investors sell those?",
+     "q": "Was it US inflation, as the news said?",
      "a": "News reports blame US inflation. The US central bank's preferred measure came in at 3.8%, just above the 3.7% forecast, which kept fears of another rate rise alive. Indian IT firms earn much of their money from US companies.",
-     "verdict": "part",
+     "verdict": "no",
      "place": "New York",
      "loc": [
       -74,
       40.7
      ],
-     "test": "US shares should have fallen on the same news.",
+     "test": "US bonds and US shares should have fallen in the same hours, between the two Mumbai closes.",
      "held": false,
-     "result": "They rose 0.8% that day. Taiwan and Korea rose the next day too. So this cannot be the whole reason.",
+     "result": "US bonds were flat and US share futures rose 0.9%. Asian markets rose 0.9% too, and oil fell. The inflation figure came out inside those hours. So none of these pointed to a fall.",
      "src": [
       [
        "The Week",
@@ -95,8 +95,8 @@
        "https://tldrdailynews.com/news/business/economy/november-pce-inflation-hits-38percent-high-reinforcing-expectations-for-january-fed-rate-hike-yy4olhvdwt"
       ],
       [
-       "Our live data",
-       "https://github.com/hellen0605/shock-desk/blob/main/docs/pulse.json"
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/main/data/clock.csv"
       ]
      ]
     },
@@ -132,7 +132,7 @@
      ]
     },
     {
-     "q": "Go back to the reason in the news. Why are US rates a threat at all?",
+     "q": "US rates did not cause this fall. Why are they still a threat?",
      "a": "The US central bank raised rates in September and again in December. Fuel costs from the Iran war pushed inflation up, along with tariffs and strong US demand.",
      "verdict": "solid",
      "place": "Washington",
@@ -164,9 +164,9 @@
      ]
     }
    ],
-   "root": "We do not know for sure. Reports blame US inflation and rate fears, and the Hormuz crisis is one reason those are high. But that does not explain why India fell while others rose. Money leaving its Indian shelter is our best guess, and it is not proven.",
-   "wrong": "If Taiwan falls hard several times and the Nifty falls with it, the shelter idea is wrong.",
-   "sure": "Low"
+   "root": "It was not oil, US rates or world fear: none of them pointed to a fall that day. The cause was something else, or an ordinary wobble. Money leaving its Indian shelter is one guess, not proven. January's sector figures are the next evidence.",
+   "wrong": "If NSDL's figures for 16 to 31 December show foreigners still buying IT and consumer goods, the shelter guess is wrong too.",
+   "sure": "High that it was not oil or US rates. Low on what it was"
   },
   {
    "id": "nifty-2026-03-19",
@@ -186,7 +186,7 @@
      ],
      "test": "If HDFC Bank were the main cause, banks should have fallen much more than the rest.",
      "held": false,
-     "result": "Banks fell 3.4%, about the same as the Nifty's 3.26% and less than car makers at 4.3%. So the bank shock looks like the smaller part. Our daily split cannot settle it, because it does not count oil's jump on the day itself.",
+     "result": "Banks fell 3.4%, about the same as the Nifty's 3.26% and less than car makers at 4.3%. In the same hours Brent rose 5.0% but US crude only 0.9%, US share futures fell 1.9% and Asian markets fell. So the bank shock looks like the smaller part.",
      "src": [
       [
        "Multibagg AI",
@@ -195,6 +195,10 @@
       [
        "Our live data",
        "https://github.com/hellen0605/shock-desk/blob/main/pulse.py"
+      ],
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/main/data/clock.csv"
       ]
      ]
     },
@@ -312,6 +316,386 @@
    "root": "A war over Gulf energy looks like the main cause. The HDFC Bank shock made it worse, but it looks like the smaller part.",
    "wrong": "We cannot separate the causes cleanly. If other big oil importers' markets had barely moved that day, the war would explain less than we think.",
    "sure": "Medium"
+  },
+  {
+   "id": "nifty-2026-07-08",
+   "date": "2026-07-08",
+   "title": "Nifty falls 2.12% as the ceasefire breaks",
+   "short": "8 July",
+   "gate": "Is it even unusual? Yes, about three normal days in one. It ended a calm spell in which foreign money had been coming back.",
+   "steps": [
+    {
+     "q": "Was oil at the scene?",
+     "a": "Yes. Oil rose 8.1% between the two Mumbai closes. US share futures fell 1.4% and Korea 5.4%. Every Indian sector we track fell, and India VIX, the fear gauge, jumped 26%.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/main/data/clock.csv"
+      ],
+      [
+       "Business Today",
+       "https://www.businesstoday.in/markets/stocks/story/why-market-is-falling-today-sensex-drops-1500-pts-nifty-tests-24000-541722-2026-07-08"
+      ]
+     ],
+     "test": "If oil mattered, the fall should stop once oil stops rising.",
+     "held": null,
+     "result": "The next day oil slipped 0.9% and the Nifty rose 0.3%. But US share futures also rose 0.9%, so this does not single out oil. And on 14 July oil rose at least 10% while the Nifty fell only 0.7%."
+    },
+    {
+     "q": "Why did oil jump?",
+     "a": "Merchant ships were attacked in the Strait of Hormuz, and the US struck more than 80 Iranian military targets. The US also withdrew its waiver on Iranian oil.",
+     "verdict": "solid",
+     "place": "Strait of Hormuz",
+     "loc": [
+      56.4,
+      26.6
+     ],
+     "src": [
+      [
+       "Multibagg AI",
+       "https://www.multibagg.ai/market-pulse/articles/nifty-sensex-fall-iran-oil-cmrk9jwh4000gp50je6u9ai9g"
+      ],
+      [
+       "Business Today",
+       "https://www.businesstoday.in/markets/stocks/story/why-market-is-falling-today-sensex-drops-1500-pts-nifty-tests-24000-541722-2026-07-08"
+      ]
+     ]
+    },
+    {
+     "q": "Why did the ceasefire break?",
+     "a": "Ships were attacked, the US struck Iran, and Iran struck US sites in Bahrain and Kuwait. President Trump said the ceasefire was over. We cannot check from market data who broke it first.",
+     "verdict": "likely",
+     "place": "Washington",
+     "loc": [
+      -77,
+      38.9
+     ],
+     "src": [
+      [
+       "Multibagg AI",
+       "https://www.multibagg.ai/market-pulse/articles/nifty-sensex-fall-iran-oil-cmrk9jwh4000gp50je6u9ai9g"
+      ]
+     ]
+    }
+   ],
+   "root": "Fighting returned to Hormuz, oil jumped, and India fell with it.",
+   "wrong": "If Indian shares had already been falling before the oil jump, oil would be a follower, not the cause.",
+   "sure": "Medium to high"
+  },
+  {
+   "id": "nifty-2026-03-30",
+   "date": "2026-03-30",
+   "title": "Nifty falls 2.14%: oil plus an RBI rule",
+   "short": "30 March",
+   "gate": "Is it even unusual? Yes, more than twice a normal day. Banks fell 3.8%, more than the rest, which is a clue worth checking.",
+   "steps": [
+    {
+     "q": "Was oil at the scene?",
+     "a": "Yes. Oil rose at least 4.3% between the two Mumbai closes, with Brent near $116. Foreign funds sold about ₹4,367 crore of shares.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/main/data/clock.csv"
+      ],
+      [
+       "Multibagg AI",
+       "https://www.multibagg.ai/market-pulse/articles/sensex-crash-march-30-2026-cmo9nxus5ug19ph0j9pyavjgv"
+      ]
+     ],
+     "test": "If it was only oil, banks should fall no harder than they usually do beside cars.",
+     "held": null,
+     "result": "Cars fell 2.4% and banks 3.8%. On the 31 other oil-jump days since the war, banks fell 1.0% on average and cars 1.3%, so an extra hit to banks fits. But on 6 March banks also fell twice as much as cars, with no new rule."
+    },
+    {
+     "q": "Why did banks fall more?",
+     "a": "The Reserve Bank had capped each bank's open currency position at $100 million. Traders expected banks to lose ₹3,000 to 4,000 crore closing out those bets.",
+     "verdict": "solid",
+     "place": "RBI, Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Multibagg AI",
+       "https://www.multibagg.ai/market-pulse/articles/nifty-sensex-fall-oil-cmnd2up7n00vomt0jv9w2906c"
+      ]
+     ]
+    },
+    {
+     "q": "Why did the RBI step in?",
+     "a": "To protect the rupee, which was falling as oil bills rose and foreign money left. So even the Indian cause leads back to the war.",
+     "verdict": "likely",
+     "place": "RBI, Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Multibagg AI",
+       "https://www.multibagg.ai/market-pulse/articles/sensex-plunges-geopolitical-fears-rbi-curbs-cmndijw3g0l7xmt0jtjhovtyj"
+      ]
+     ]
+    },
+    {
+     "q": "Why was oil still rising?",
+     "a": "The war had entered its fifth week and Hormuz stayed shut to most ships. Hopes for a ceasefire had faded days earlier.",
+     "verdict": "solid",
+     "place": "Strait of Hormuz",
+     "loc": [
+      56.4,
+      26.6
+     ],
+     "src": [
+      [
+       "Multibagg AI",
+       "https://www.multibagg.ai/market-pulse/articles/sensex-nifty-crash-west-asia-tensions-cmnd9szvy0l74mt0jot3nwsvb"
+      ]
+     ]
+    }
+   ],
+   "root": "Oil and falling world shares (Asia down 2.1%, US futures down 1.2%) pushed the market down, and a central bank rule probably pushed banks down further. The rule was a response to pressure on the rupee.",
+   "wrong": "If banks had fallen just as much on days with an oil jump but no new rule, the RBI part would be smaller.",
+   "sure": "Medium"
+  },
+  {
+   "id": "nifty-2026-03-27",
+   "date": "2026-03-27",
+   "title": "Nifty falls 2.09% as peace hopes fade",
+   "short": "27 March",
+   "gate": "Is it even unusual? Yes, more than twice a normal day. It covers two days of world news, because Mumbai was closed on 26 March.",
+   "steps": [
+    {
+     "q": "Was oil at the scene?",
+     "a": "Yes. Oil rose at least 8.7% between the two Mumbai closes. US share futures fell 2.2% and the rupee weakened 0.9%. Asian markets fell on 26 March, when Mumbai was shut, and slipped again on the 27th.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/main/data/clock.csv"
+      ]
+     ],
+     "test": "IT firms earn in dollars, so an oil shock should hurt them least.",
+     "held": true,
+     "result": "IT fell 0.4%, while cars fell 2.8% and banks 2.7%."
+    },
+    {
+     "q": "Why did oil jump?",
+     "a": "Iran rejected a 15-point US peace plan and denied that talks were under way. Traders stopped betting on a quick end to the war.",
+     "verdict": "solid",
+     "place": "Tehran",
+     "loc": [
+      51.4,
+      35.7
+     ],
+     "src": [
+      [
+       "ING",
+       "https://think.ing.com/downloads/pdf/article/the-commodities-feed-oil-volatile-as-ceasefire-talks-stall"
+      ],
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/economy/2026/3/26/oil-prices-rise-higher-as-iran-denies-us-talks-dimming-deescalation-hopes"
+      ]
+     ]
+    },
+    {
+     "q": "Why does peace news move oil so much?",
+     "a": "Hormuz had carried about a fifth of the world's oil, and it had been almost shut for nearly a month. Only a deal could reopen it.",
+     "verdict": "solid",
+     "place": "Strait of Hormuz",
+     "loc": [
+      56.4,
+      26.6
+     ],
+     "src": [
+      [
+       "ICIS",
+       "https://www.icis.com/explore/resources/news/2026/03/26/11192049/oil-prices-climb-on-uncertainty-over-mideast-war-de-escalation/"
+      ]
+     ]
+    }
+   ],
+   "root": "A failed peace plan kept Hormuz shut, oil jumped, and India fell along with US and Asian shares.",
+   "wrong": "US shares fell in the same hours, so some of the fall could be world fear rather than oil.",
+   "sure": "Medium"
+  },
+  {
+   "id": "nifty-2026-03-23",
+   "date": "2026-03-23",
+   "title": "Nifty falls 2.60% on a 48-hour ultimatum",
+   "short": "23 March",
+   "gate": "Is it even unusual? Yes, about three normal days in one, and the second worst day of the year.",
+   "steps": [
+    {
+     "q": "Was oil at the scene?",
+     "a": "Only partly. Oil rose 2.5%, just under our mark for a big move. World fear was larger: Asian markets fell 4.0% on average and US share futures 1.9%.",
+     "verdict": "part",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/main/data/clock.csv"
+      ],
+      [
+       "NewsGram, IANS",
+       "https://www.newsgram.com/business/2026/03/23/sensex-crashes-1836-points-nifty-slumps-26-pc-as-middle-east-tensions-intensify"
+      ]
+     ]
+    },
+    {
+     "q": "Why was the whole world afraid?",
+     "a": "On Saturday 21 March, President Trump gave Iran 48 hours to reopen Hormuz or have its power plants destroyed. Iran warned it could hit US sites in the Gulf.",
+     "verdict": "solid",
+     "place": "Washington",
+     "loc": [
+      -77,
+      38.9
+     ],
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/03/23/cnbc-daily-open-us-iran-hormuz-threats-oil-markets-trump.html"
+      ],
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/3/22/trump-issues-48-hour-hormuz-strait-ultimatum-threatens-iran-power-plants"
+      ]
+     ],
+     "test": "If the threat caused the fall, lifting it should bring a rebound.",
+     "held": true,
+     "result": "On 23 March the strikes were put off. By the next Mumbai close oil had fallen 6.5% and the Nifty had risen 1.8%."
+    },
+    {
+     "q": "Why was Hormuz worth an ultimatum?",
+     "a": "About a fifth of the world's oil and gas passes through it, and fuel prices were soaring. Iran was keeping it closed to what it called enemy ships.",
+     "verdict": "solid",
+     "place": "Strait of Hormuz",
+     "loc": [
+      56.4,
+      26.6
+     ],
+     "src": [
+      [
+       "Fortune",
+       "https://fortune.com/2026/03/21/trump-iran-war-48-hours-deadline-strait-of-hormuz-power-plants/"
+      ],
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/3/22/trump-issues-48-hour-hormuz-strait-ultimatum-threatens-iran-power-plants"
+      ]
+     ]
+    }
+   ],
+   "root": "A threat of a wider war over Hormuz frightened every market at once. India fell with the world, and partly recovered when the threat was put off.",
+   "wrong": "If India had fallen much more than the rest of Asia, we would need an Indian cause as well. It did not.",
+   "sure": "High"
+  },
+  {
+   "id": "nifty-2026-03-13",
+   "date": "2026-03-13",
+   "title": "Nifty falls 2.06% as oil passes $100",
+   "short": "13 March",
+   "gate": "Is it even unusual? Yes, nearly three normal days in one, at the end of a week in which the Nifty lost 5.3%.",
+   "steps": [
+    {
+     "q": "Was oil at the scene?",
+     "a": "Yes. Oil rose at least 5.0% between the two Mumbai closes. US share futures fell 1.2% and Asian markets 1.1% on average, so India did worse than both.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/main/data/clock.csv"
+      ],
+      [
+       "Analytics Insight",
+       "https://www.analyticsinsight.net/stocks/stock-market-today-sensex-down-963-points-nifty-hits-23305-rupee-at-record-low-as-oil-tops-100"
+      ]
+     ]
+    },
+    {
+     "q": "Who was selling?",
+     "a": "Foreign funds. They sold a net ₹52,703 crore of Indian shares from 1 to 15 March, most of it banks and finance.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "NSDL",
+       "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Mar152026.html"
+      ],
+      [
+       "NSDL, all fortnights",
+       "https://github.com/hellen0605/shock-desk/blob/main/data/fpi_sectors.csv"
+      ]
+     ],
+     "money": {
+      "to": "2026-03-15",
+      "sectors": [
+       "Financial Services",
+       "Automobile and Auto Components",
+       "Telecommunication",
+       "Capital Goods"
+      ]
+     },
+     "test": "If they were leaving because of the war, the selling should start with it.",
+     "held": null,
+     "result": "They were small net buyers (₹2,940 crore) from 16 to 28 February, so the selling restarted with the war. But they had also sold ₹35,960 crore in January, before it."
+    },
+    {
+     "q": "Why did oil jump?",
+     "a": "On 12 March Iran's new leader, Mojtaba Khamenei, vowed to keep fighting and threatened to keep Hormuz shut.",
+     "verdict": "solid",
+     "place": "Tehran",
+     "loc": [
+      51.4,
+      35.7
+     ],
+     "src": [
+      [
+       "Analytics Insight",
+       "https://www.analyticsinsight.net/stocks/stock-market-today-sensex-down-963-points-nifty-hits-23305-rupee-at-record-low-as-oil-tops-100"
+      ],
+      [
+       "Multibagg AI",
+       "https://www.multibagg.ai/market-pulse/articles/nifty-falls-geopolitical-tensions-2026-cmmooo1o100nxo80jhygcfyx0"
+      ]
+     ]
+    }
+   ],
+   "root": "Iran's vow to fight on kept Hormuz shut, oil passed $100, and foreign funds were leaving India.",
+   "wrong": "Fortnight totals cannot show what foreign funds did on this exact day.",
+   "sure": "Medium to high"
   }
  ]
 }

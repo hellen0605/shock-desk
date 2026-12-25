@@ -32,6 +32,9 @@ jobs:
       - name: India desk
         run: python india.py
         continue-on-error: true
+      - name: Check fund flow sources (temporary)
+        run: python flows_probe.py
+        continue-on-error: true
       - name: Live pulse
         run: python pulse.py
         continue-on-error: true

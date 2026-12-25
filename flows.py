@@ -58,7 +58,9 @@ def month():
         if day and kind == "Equity" and "Equity schemes" not in c:
             if c[0] == "Equity" and c[1] == "Stock Exchange": ex += num(c[4])
             elif c[0].startswith("Primary market"): pr += num(c[3])
-    assert day, "no daily rows"; return dict(through=datetime.strptime(day, "%d-%b-%Y").date().isoformat(), market=round(ex), new_issues=round(pr))
+    assert day, "no daily rows"; name = datetime.strptime(day, "%d-%b-%Y").strftime("%B")
+    year = [x for c in rows(get(NSDL+"Reports/Yearwise.aspx?RptType=6")) for x in c]; said = num(year[len(year)-1-year[::-1].index(name)+1])      # NSDL's own month total, as a second count
+    assert abs(said-ex-pr) <= 60, f"daily rows give {ex+pr:.0f}, the yearly table says {said:.0f}"; return dict(yearly_table=round(said), through=datetime.strptime(day, "%d-%b-%Y").date().isoformat(), market=round(ex), new_issues=round(pr))
 def main():
     src, mon = [], None
     for n, f in (("Daily foreign and domestic funds, MSE", daily), ("Foreign buying by sector, NSDL", sectors)):

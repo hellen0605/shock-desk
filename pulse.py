@@ -63,11 +63,12 @@ def split(S):
         out.append(dict(date=str(Z.index[i].date()), move=round(float(z.y), 2), parts=part, own=round(own, 2), own_size=round(abs(own)/float(res.std()), 1), size=round(abs(float(z.y))/float(h.y.std()), 1), fits=round(100*float(1-res.var()/h.y.var()))))
     return out
 def swap_test(S):
-    """Written before the result was seen. Idea: India is now where money hides from the AI boom, so it should lag when Taiwan's chip shares jump.
-    It holds if Nifty minus world-average-Asia falls as Taiwan rises: a daily correlation below zero over the last 60 shared sessions, and lower than over the year before them."""
-    f = pd.concat([S["Nifty 50"], S["Taiwan Taiex"], S["US S&P 500"]], axis=1).ffill(limit=2).dropna(); f.columns = ["n", "t", "u"]; r = f.pct_change().dropna(); r["gap"] = r.n-r.u.shift(1); r = r.dropna(); r = r[r.t != 0]
-    c = lambda z: round(float(z.gap.corr(z.t)), 2); k = r.iloc[-60:]; j = r.iloc[-310:-60]; up = k[k.t >= .01]
-    return dict(now=c(k), before=c(j), plain_now=round(float(k.n.corr(k.t)), 2), plain_before=round(float(j.n.corr(j.t)), 2), n=len(k), jumps=len(up), nifty_on_jumps=round(100*float(up.n.mean()), 2), nifty_fell_on_jumps=int((up.n < 0).sum()), holds=bool(c(k) < 0 and c(k) < c(j)))
+    """Idea 3: India is a shelter from the AI boom, so the Nifty moves opposite to Taiwan's chip-heavy market.
+    'before' and 'then' describe the data that suggested the idea, up to 24 December 2026. Only sessions after that can test it.
+    Pass rule for the new sessions: at least 60 of them, with a daily correlation below zero. Days when either market was shut are left out."""
+    r = pd.concat([S["Nifty 50"], S["Taiwan Taiex"]], axis=1, join="inner").dropna().pct_change().dropna(); r.columns = ["n", "t"]; c = lambda z: round(float(z.n.corr(z.t)), 2)
+    old, new = r[:"2026-12-24"], r["2026-12-25":]; k, j = old.iloc[-60:], old.iloc[-310:-60]; up = k[k.t >= .01]
+    return dict(before=c(j), then=c(k), jumps=len(up), fell=int((up.n < 0).sum()), rose=int((up.n > 0).sum()), new=len(new), new_link=c(new) if len(new) >= 10 else None, verdict=("pass" if c(new) < 0 else "fail") if len(new) >= 60 else "waiting")
 def main():
     S, src = {}, []
     for n, s in SYM.items():
@@ -82,13 +83,14 @@ def main():
     tiles = []
     for n, x in S.items():
         if n == "Oil fund" or len(x) < 30: continue
+        w = x.attrs.get("live"); x = pd.concat([x, pd.Series([w], [x.index[-1]+pd.Timedelta(days=1)])]) if w else x      # an open market shows its price so far
         p = lambda k: float(x.iloc[-1]/x.iloc[-1-k]-1)*100; q = n == "US 10-year yield"; v = 100*x.pct_change().iloc[-251:-1].std(); y = x.iloc[-30:]
-        tiles.append(dict(name=n, last=round(float(x.iloc[-1]), 2), date=str(x.index[-1].date()), day=round(float(x.iloc[-1]-x.iloc[-2]), 2) if q else round(p(1), 2), week=round(p(5), 1), month=round(p(21), 1), size=round(abs(p(1))/float(v), 1), points=q, note=cn if n == "Brent oil" else None,
+        tiles.append(dict(name=n, last=round(float(x.iloc[-1]), 2), date=str(x.index[-1].date()), open=bool(w), day=round(float(x.iloc[-1]-x.iloc[-2]), 2) if q else round(p(1), 2), week=round(p(5), 1), month=round(p(21), 1), size=round(abs(p(1))/float(v), 1), points=q, note=cn if n == "Brent oil" else None,
                           line=[round(float(100*a/y.iloc[0]), 1) for a in y]))
     H, hs = headlines(); every = split(S); days = every[-60:]; big = sorted(every, key=lambda d: d["move"])[:8]+sorted(every, key=lambda d: -d["move"])[:4]
     try: swap = swap_test(S)
     except Exception as e: swap = dict(error=type(e).__name__)
-    al = [dict(name=t["name"], day=t["day"], size=t["size"], date=t["date"]) for t in tiles if t["name"] in ("Nifty 50", "Brent oil", "Rupee per dollar", "India VIX") and t["size"] >= 2]
+    al = [dict(name=t["name"], day=t["day"], size=t["size"], date=t["date"], open=t["open"]) for t in tiles if t["name"] in ("Nifty 50", "Brent oil", "Rupee per dollar", "India VIX") and t["size"] >= 2]
     json.dump(dict(made=datetime.now(timezone.utc).isoformat(timespec="seconds"), tiles=tiles, days=days, big=big, swap=swap, alerts=al, news=H, sources=src, feeds=hs), open("docs/pulse.json", "w"), separators=(",", ":"), ensure_ascii=False, allow_nan=False)
     print(len(tiles), "markets", len(H), "headlines", [h for h in hs if not h["ok"]], swap)
 if __name__ == "__main__": main()

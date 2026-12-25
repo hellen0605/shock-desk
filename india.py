@@ -10,15 +10,17 @@ SYM = {"Sensex": "^BSESN", "Nifty 50": "^NSEI", "India VIX": "^INDIAVIX", "Banks
        "Pharma": "^CNXPHARMA", "Metals": "^CNXMETAL", "Real estate": "^CNXREALTY", "World": "^GSPC"}
 WAR = "2026-02-27"      # last market day before the war that shut Hormuz
 def yahoo(s):
+    """Finished daily closes, dated in the exchange's own time zone. If the market is open now, today's price is kept apart in attrs["live"]."""
     u = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(s)}?period1=0&period2={int(time.time())}&interval=1d"
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as f: r = json.load(f)["chart"]["result"][0]
-    x = pd.Series(r["indicators"]["quote"][0]["close"], pd.to_datetime(r["timestamp"], unit="s").normalize()).dropna()
-    m = r["meta"]; at = m.get("regularMarketTime"); end = m.get("currentTradingPeriod", {}).get("regular", {}).get("end", 0)
-    if at and m.get("regularMarketPrice"):      # the daily list can miss the newest session, so fill it from the quote, but only once that session is over
-        d = pd.to_datetime(at, unit="s").normalize(); same = pd.to_datetime(end, unit="s").normalize() == d
-        if same and time.time() < end: x = x[x.index < d]
-        elif d >= x.index[-1].normalize(): x[d] = float(m["regularMarketPrice"])
-    x = x[~x.index.duplicated(keep="last")].sort_index(); return x[x.index.dayofweek < 5]
+    m = r["meta"]; tz = m.get("exchangeTimezoneName") or "UTC"; day = lambda t: pd.to_datetime(t, unit="s", utc=True).tz_convert(tz).normalize().tz_localize(None)
+    x = pd.Series(r["indicators"]["quote"][0]["close"], day(r["timestamp"])).dropna(); x = x[~x.index.duplicated(keep="last")].sort_index()
+    p, at, reg = m.get("regularMarketPrice"), m.get("regularMarketTime"), m.get("currentTradingPeriod", {}).get("regular", {}); now, live = time.time(), None
+    if p and at:      # the daily list can miss the newest session, so fill it from the quote, but only once that session is over
+        d = day(at)
+        if reg.get("start", 0) <= now < reg.get("end", 0): x = x[x.index < day(int(now))]; live = float(p) if d == day(int(now)) else None
+        elif d >= x.index[-1]: x[d] = float(p)
+    x = x[x.index.dayofweek < 5]; x.attrs["live"] = live; return x
 def study(S, sh):
     """Change from 5 weekdays before the shock date, when the oil move began, to 20 weekdays after it, against every other day.
     'median' is the typical case, 'mean' is pulled about by a few extreme ones. 'after' is the median from the shock date only. World is cut to the Nifty's years so they compare."""

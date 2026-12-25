@@ -1,10 +1,10 @@
 """Logs official reports of attacks and scares at sea (UKMTO, the UK navy's shipping desk) to data/attacks.csv.
 Source: hormuz.data-tracking.net, a free public copy with no key. Reports: Open Government Licence. Table: CC BY 4.0.
 Rows are only ever added. It is a dated clue for "what set oil off?", never proof: a report can follow a price move."""
-import csv, datetime as dt, os, re, requests
+import csv, datetime as dt, json, os, re, urllib.request
 
 URL, OUT = "https://hormuz.data-tracking.net/api/incidents", "data/attacks.csv"
-COLS = ["id", "when_utc", "time_from", "type", "place", "lat", "lon", "text", "added"]
+COLS = ["id", "when_utc", "time_from", "type", "ship", "place", "lat", "lon", "text", "added"]
 STATED = re.compile(r"date:?\s*(\d{1,2})\s+([a-z]{3})[a-z]*\.?\s+(\d{4}|\d{2})\b.{0,25}?time:?\s*(\d{2}):?(\d{2})", re.I | re.S)
 
 def rows(j):
@@ -12,7 +12,7 @@ def rows(j):
     t, words = j["t"], j["s"]
     text = set(t["k"])
     for r in t["r"]:
-        yield {c: words[v] if c in text and isinstance(v, int) else v for c, v in zip(t["c"], r)}
+        yield {c: words[v] if i in text and isinstance(v, int) else v for i, (c, v) in enumerate(zip(t["c"], r))}
 
 def when(r):
     """The report's own stated time wins; the table's time can be hours out."""
@@ -26,9 +26,8 @@ def when(r):
     return dt.datetime.fromtimestamp(r["ts"], dt.timezone.utc).replace(tzinfo=None), "table"
 
 def main():
-    g = requests.get(URL, timeout=30, headers={"User-Agent": "shock-desk (github.com/hellen0605/shock-desk)", "Accept": "application/json"})
-    g.raise_for_status()
-    got = list(rows(g.json()))
+    q = urllib.request.Request(URL, headers={"User-Agent": "shock-desk (github.com/hellen0605/shock-desk)", "Accept": "application/json"})
+    with urllib.request.urlopen(q, timeout=30) as g: got = list(rows(json.load(g)))
     if not got: raise SystemExit("no reports in the table: left the log alone")
     old = list(csv.DictReader(open(OUT, encoding="utf-8"))) if os.path.exists(OUT) else []
     seen = {r["id"] for r in old}
@@ -36,7 +35,7 @@ def main():
     new = []
     for r in got:
         w, how = when(r)
-        row = dict(id=str(r["id"]), when_utc=w.strftime("%Y-%m-%d %H:%M"), time_from=how, type=str(r["type"]).strip(), place=str(r["place"]).strip(),
+        row = dict(id=str(r["id"]), when_utc=w.strftime("%Y-%m-%d %H:%M"), time_from=how, type=str(r["type"]).strip(), ship=str(r["vessel_type"]).strip(), place=str(r["place"]).strip(),
                    lat=str(r["lat"]), lon=str(r["lon"]), text=" ".join(str(r["text"]).split())[:400], added=dt.date.today().isoformat())
         spot = (row["when_utc"], row["lat"], row["lon"])
         if row["id"] in seen or spot in spots: continue

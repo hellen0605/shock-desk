@@ -38,6 +38,9 @@ jobs:
       - name: Who bought, who sold
         run: python flows.py
         continue-on-error: true
+      - name: Attacks on ships
+        run: python attacks.py
+        continue-on-error: true
       - name: Live pulse
         run: python pulse.py
         continue-on-error: true

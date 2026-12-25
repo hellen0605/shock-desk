@@ -32,8 +32,8 @@ jobs:
       - name: India desk
         run: python india.py
         continue-on-error: true
-      - name: Check fund flow sources (temporary)
-        run: python flows_probe.py
+      - name: Who bought, who sold
+        run: python flows.py
         continue-on-error: true
       - name: Live pulse
         run: python pulse.py

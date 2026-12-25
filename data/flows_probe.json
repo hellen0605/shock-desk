@@ -1,0 +1,1071 @@
+{
+"latest": {
+"size": 59054,
+"rows": [
+[
+"Stock exchanges compile the provisional FII/FPI trade data o"
+],
+[
+"Daily Trends in FPI Investments on 24-Dec-2026"
+],
+[
+"Reporting Date",
+"Debt/Debt-VRR/Equity/Hybrid",
+"Investment Route",
+"Gross Purchases(Rs. Crore)",
+"Gross Sales (Rs. Crore)",
+"Net Investment (Rs. Crore)",
+"Net Investment US($) million",
+"Conversion (1 USD TO INR)*"
+],
+[
+"24-Dec-2026",
+"Equity",
+"Stock Exchange",
+"10783.78",
+"10355.33",
+"428.45",
+"46.12",
+"Rs.92.9061"
+],
+[
+"Primary market & others",
+"751.77",
+"0.00",
+"751.77",
+"80.92"
+],
+[
+"Sub-total",
+"11535.55",
+"10355.33",
+"1180.22",
+"127.04"
+],
+[
+"Debt-General Limit",
+"Stock Exchange",
+"1798.83",
+"514.83",
+"1284.00",
+"138.20"
+],
+[
+"Primary market & others",
+"2854.00",
+"0.00",
+"2854.00",
+"307.19"
+],
+[
+"Sub-total",
+"4652.83",
+"514.83",
+"4138.00",
+"445.39"
+],
+[
+"Debt-VRR",
+"Stock Exchange",
+"32.83",
+"5.65",
+"27.18",
+"2.93"
+],
+[
+"Primary market & others",
+"75.00",
+"573.52",
+"(498.52)",
+"(53.66)"
+],
+[
+"Sub-total",
+"107.83",
+"579.17",
+"(471.34)",
+"(50.73)"
+],
+[
+"Debt-FAR",
+"Stock Exchange",
+"1231.08",
+"101.24",
+"1129.84",
+"121.61"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"1231.08",
+"101.24",
+"1129.84",
+"121.61"
+],
+[
+"Hybrid",
+"Stock Exchange",
+"18.10",
+"13.09",
+"5.01",
+"0.54"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"18.10",
+"13.09",
+"5.01",
+"0.54"
+],
+[
+"Mutual Funds",
+"Equity schemes",
+"23.58",
+"1.49",
+"22.09",
+"2.38"
+],
+[
+"Debt schemes",
+"9.00",
+"0.00",
+"9.00",
+"0.97"
+],
+[
+"Hybrid schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Solution oriented schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Other schemes",
+"0.69",
+"0.00",
+"0.69",
+"0.07"
+],
+[
+"Sub-total",
+"33.27",
+"1.49",
+"31.78",
+"3.42"
+],
+[
+"AIFs",
+"Stock Exchange",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Total",
+"17578.66",
+"11565.15",
+"6013.51",
+"647.27"
+],
+[
+"Note"
+],
+[
+"Reporting Date",
+"Derivative Products",
+"Buy",
+"Sell",
+"Open Interest at the end of the date"
+],
+[
+"No. of Contracts",
+"Amount in Crore",
+"No. of Contracts",
+"Amount in Crore",
+"No. of Contracts",
+"Amount in Crore"
+],
+[
+"24-Dec-2026",
+"Index Futures",
+"37058.00",
+"6413.85",
+"38984.00",
+"6743.79",
+"218863.00",
+"37462.04"
+],
+[
+"Index Options",
+"16668718.00",
+"2775865.78",
+"16729955.00",
+"2786757.53",
+"3365888.00",
+"571091.25"
+],
+[
+"Stock Futures",
+"2151999.00",
+"140992.74",
+"2131952.00",
+"140578.41",
+"6340367.00",
+"422287.63"
+],
+[
+"Stock Options",
+"408652.00",
+"29274.55",
+"393277.00",
+"28248.20",
+"1524483.00",
+"106334.55"
+],
+[
+"Interest Rate Futures",
+"0.00",
+"0.00",
+"0.00",
+"0.00",
+"3325.00",
+"64.54"
+],
+[
+"Currency Futures",
+"168268.00",
+"1567.48",
+"233759.00",
+"2172.33",
+"375051.00",
+"3.49"
+],
+[
+"Currency Options",
+"0.00",
+"0.00",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Commodity Futures",
+"27596.00",
+"818.19",
+"29545.00",
+"832.46",
+"105144.00",
+"2061.37"
+],
+[
+"Commodity Options",
+"1687705.00",
+"39994.36",
+"1663190.00",
+"39209.30",
+"225000.00",
+"6731.16"
+],
+[
+"The above report is compiled on the basis of reports submitt"
+]
+],
+"links": []
+},
+"monthly": {
+"size": 290973,
+"rows": [
+[
+"Stock exchanges compile the provisional FII/FPI trade data o"
+],
+[
+"Daily Trends in FPI Investments on 24-Dec-2026"
+],
+[
+"Reporting Date",
+"Debt/Debt-VRR/Equity/Hybrid",
+"Investment Route",
+"Gross Purchases(Rs. Crore)",
+"Gross Sales (Rs. Crore)",
+"Net Investment (Rs. Crore)",
+"Net Investment US($) million",
+"Conversion (1 USD TO INR)*"
+],
+[
+"01-Dec-2026",
+"Equity",
+"Stock Exchange",
+"79313.60",
+"69439.69",
+"9873.91",
+"1066.64",
+"Rs.92.5699"
+],
+[
+"Primary market & others",
+"283.46",
+"11.28",
+"272.18",
+"29.40"
+],
+[
+"Sub-total",
+"79597.06",
+"69450.97",
+"10146.09",
+"1096.04"
+],
+[
+"Debt-General Limit",
+"Stock Exchange",
+"78.06",
+"214.49",
+"(136.43)",
+"(14.74)"
+],
+[
+"Primary market & others",
+"0.00",
+"16.36",
+"(16.36)",
+"(1.77)"
+],
+[
+"Sub-total",
+"78.06",
+"230.85",
+"(152.79)",
+"(16.51)"
+],
+[
+"Debt-VRR",
+"Stock Exchange",
+"138.31",
+"0.00",
+"138.31",
+"14.94"
+],
+[
+"Primary market & others",
+"0.00",
+"105.24",
+"(105.24)",
+"(11.37)"
+],
+[
+"Sub-total",
+"138.31",
+"105.24",
+"33.07",
+"3.57"
+],
+[
+"Debt-FAR",
+"Stock Exchange",
+"541.22",
+"5427.29",
+"(4886.07)",
+"(527.82)"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"541.22",
+"5427.29",
+"(4886.07)",
+"(527.82)"
+],
+[
+"Hybrid",
+"Stock Exchange",
+"27.46",
+"142.56",
+"(115.10)",
+"(12.43)"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"27.46",
+"142.56",
+"(115.10)",
+"(12.43)"
+],
+[
+"Mutual Funds",
+"Equity schemes",
+"35.24",
+"4.24",
+"31.00",
+"3.35"
+],
+[
+"Debt schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Hybrid schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Solution oriented schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Other schemes",
+"0.01",
+"1.56",
+"(1.55)",
+"(0.17)"
+],
+[
+"Sub-total",
+"35.25",
+"5.80",
+"29.45",
+"3.18"
+],
+[
+"AIFs",
+"Stock Exchange",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Total",
+"80417.36",
+"75362.71",
+"5054.65",
+"546.03"
+],
+[
+"02-Dec-2026",
+"Equity",
+"Stock Exchange",
+"18454.86",
+"18365.41",
+"89.45",
+"9.72",
+"Rs.92.0456"
+],
+[
+"Primary market & others",
+"23.07",
+"16.60",
+"6.47",
+"0.70"
+],
+[
+"Sub-total",
+"18477.93",
+"18382.01",
+"95.92",
+"10.42"
+],
+[
+"Debt-General Limit",
+"Stock Exchange",
+"18.61",
+"471.56",
+"(452.95)",
+"(49.21)"
+],
+[
+"Primary market & others",
+"0.00",
+"45.65",
+"(45.65)",
+"(4.96)"
+],
+[
+"Sub-total",
+"18.61",
+"517.21",
+"(498.60)",
+"(54.17)"
+],
+[
+"Debt-VRR",
+"Stock Exchange",
+"54.96",
+"276.79",
+"(221.83)",
+"(24.10)"
+],
+[
+"Primary market & others",
+"0.00",
+"390.65",
+"(390.65)",
+"(42.44)"
+],
+[
+"Sub-total",
+"54.96",
+"667.44",
+"(612.48)",
+"(66.54)"
+],
+[
+"Debt-FAR",
+"Stock Exchange",
+"1547.78",
+"836.83",
+"710.95",
+"77.24"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"1547.78",
+"836.83",
+"710.95",
+"77.24"
+],
+[
+"Hybrid",
+"Stock Exchange",
+"25.62",
+"13.78",
+"11.84",
+"1.29"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"25.62",
+"13.78",
+"11.84",
+"1.29"
+],
+[
+"Mutual Funds",
+"Equity schemes",
+"5.09",
+"4.62",
+"0.47",
+"0.05"
+],
+[
+"Debt schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Hybrid schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Solution oriented schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Other schemes",
+"148.11",
+"1.37",
+"146.74",
+"15.94"
+],
+[
+"Sub-total",
+"153.20",
+"5.99",
+"147.21",
+"15.99"
+],
+[
+"AIFs",
+"Stock Exchange",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Total",
+"20278.10",
+"20423.26",
+"(145.16)",
+"(15.77)"
+],
+[
+"03-Dec-2026",
+"Equity",
+"Stock Exchange",
+"19945.31",
+"18017.75",
+"1927.56",
+"207.42",
+"Rs.92.9318"
+],
+[
+"Primary market & others",
+"116.24",
+"0.68",
+"115.56",
+"12.43"
+],
+[
+"Sub-total",
+"20061.55",
+"18018.43",
+"2043.12",
+"219.85"
+],
+[
+"Debt-General Limit",
+"Stock Exchange",
+"380224.47",
+"380832.94",
+"(608.47)",
+"(65.47)"
+],
+[
+"Primary market & others",
+"150.00",
+"0.00",
+"150.00",
+"16.14"
+],
+[
+"Sub-total",
+"380374.47",
+"380832.94",
+"(458.47)",
+"(49.33)"
+],
+[
+"Debt-VRR",
+"Stock Exchange",
+"310.72",
+"9.95",
+"300.77",
+"32.36"
+],
+[
+"Primary market & others",
+"0.00",
+"37.56",
+"(37.56)",
+"(4.04)"
+],
+[
+"Sub-total",
+"310.72",
+"47.51",
+"263.21",
+"28.32"
+],
+[
+"Debt-FAR",
+"Stock Exchange",
+"2301.29",
+"1318.28",
+"983.01",
+"105.78"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"2301.29",
+"1318.28",
+"983.01",
+"105.78"
+],
+[
+"Hybrid",
+"Stock Exchange",
+"19.49",
+"14.63",
+"4.86",
+"0.52"
+],
+[
+"Primary market & others",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+],
+[
+"Sub-total",
+"19.49",
+"14.63",
+"4.86",
+"0.52"
+],
+[
+"Mutual Funds",
+"Equity schemes",
+"3.97",
+"224.69",
+"(220.72)",
+"(23.75)"
+],
+[
+"Debt schemes",
+"0.00",
+"0.00",
+"0.00",
+"0.00"
+]
+],
+"links": []
+},
+"yearwise": {
+"size": 64447,
+"rows": [
+[
+"FPI Net Investment Details (Calendar Year)",
+"Year: 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012"
+],
+[
+"",
+"Monthly FPI Net Investments (Calendar Year - 2026)",
+"Currency: INR USD"
+],
+[
+"Calendar Year",
+"INR Crores"
+],
+[
+"Equity",
+"Debt",
+"Hybrid",
+"Mutual Funds",
+"Alternative Investment Funds(AIFs)",
+"Total"
+],
+[
+"Equity",
+"Debt-General Limit",
+"Debt-VRR",
+"Debt-FAR",
+"Hybrid",
+"Equity",
+"Debt",
+"Hybrid",
+"Solution Oriented",
+"Other",
+"AIF"
+],
+[
+"January",
+"-35962",
+"-7308",
+"60",
+"13261",
+"232",
+"312",
+"42",
+"0",
+"0",
+"128",
+"-4",
+"-29240",
+"February",
+"22615",
+"5380",
+"4772",
+"8639",
+"-3896",
+"252",
+"14",
+"-152",
+"0",
+"180",
+"0",
+"37804",
+"March",
+"-117775",
+"6304",
+"-3228",
+"-11545",
+"1868",
+"-107",
+"-335",
+"-147",
+"0",
+"-773",
+"0",
+"-125736",
+"April"
+],
+[
+"** up to 24 Dec 2026"
+],
+[
+"* The data presented above is compiled on the basis of repor"
+],
+[
+"* No bifurcation of net investment data available before Mar"
+]
+],
+"links": [
+"2026"
+]
+},
+"msei": {
+"size": 105776,
+"rows": [
+[
+"Category",
+"Date",
+"Buy Value",
+"Sell Value",
+"Net Value"
+],
+[
+"FII/FPI",
+"24-Dec-2026",
+"7,177.25",
+"9,032.40",
+"-1,855.15"
+],
+[
+"As on 24 Dec, 2026"
+],
+[
+"Category",
+"Date",
+"Buy Value",
+"Sell Value",
+"Net Value"
+],
+[
+"DII",
+"24-Dec-2026",
+"14,492.91",
+"12,281.71",
+"2,211.20"
+],
+[
+"As on 24 Dec, 2026"
+]
+],
+"links": []
+},
+"sebi_mf": {
+"size": 44106,
+"rows": [],
+"links": []
+},
+"bse_part": {
+"size": 16612,
+"rows": [],
+"links": []
+},
+"sel": {
+"size": 95553,
+"rows": [
+[
+"DEC 15, 2026 NOV 30, 2026 NOV 15, 2026 OCT 31, 2026 OCT 15, "
+]
+],
+"links": [
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_April152014.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_April152015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_April302014.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_April302015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_August152014.htm",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_August152015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_August312014.htm",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_August312015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_July152014.htm",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_July152015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_July312014.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_July312015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_June152014.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_June152015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_June302014.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_June302015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_May152014.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_May152015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_May302014.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_May312015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_Oct15302014.htm",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_Sep152014.htm",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_Sep152015.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInestSector_Sep302014.htm",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSecor_Jan312012.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSectorApril302020.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSectorMay152020.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152012.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152013.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152016.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152017.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152018.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152021.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152022.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152023.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152024.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152025.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr152026.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr302012.html",
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Apr302013.html"
+],
+"options": [
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+"DEC 15, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+"NOV 30, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov152026.html",
+"NOV 15, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Oct312026.html",
+"OCT 31, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Oct152026.html",
+"OCT 15, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Sep302026.html",
+"SEP 30, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Sep152026.html",
+"SEP 15, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Aug312026.html",
+"AUG 31, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Aug152026.html",
+"AUG 15, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Jul312026.html",
+"JUL 31, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Jul152026.html",
+"JUL 15, 2026"
+],
+[
+"~/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_June302026.html",
+"JUNE 30, 2026"
+]
+]
+}
+}

@@ -45,7 +45,7 @@ def drivers(T):
         h = Z.iloc[i-120:i]; A = np.c_[np.ones(len(h)), h[list(X)]]; b, *_ = np.linalg.lstsq(A, h.Nifty, rcond=None); e = h.Nifty-A@b; z = Z.iloc[i]
         part = {k: round(float(b[j+1]*z[k]), 2) for j, k in enumerate(X)}; days.append(dict(date=str(Z.index[i].date()), move=round(float(z.Nifty), 2), parts=part, own=round(float(z.Nifty)-sum(part.values()), 2), size=round(abs(float(z.Nifty))/float(h.Nifty.std()), 1), fits=round(100*float(1-e.var()/h.Nifty.var()))))
     since = war.drop(worst.index, errors="ignore").dropna(subset=["Oil", "Nifty"])
-    return dict(made=str(pd.Timestamp.now("UTC"))[:16], through=str(T.index[-1].date()), normal={k: round(v, 2) for k, v in sd.items()}, before=group(pre), since=group(war), since_without_worst=round(float(since["Oil"].corr(since.Nifty)), 2), recent=dict(link=round(float(war.iloc[-40:]["Oil"].corr(war.iloc[-40:].Nifty)), 2), n=40), worst=rows, base=base, days=days)
+    return dict(made=str(pd.Timestamp.now("UTC"))[:16], through=str(T.index[-1].date()), normal={k: round(v, 2) for k, v in sd.items()}, before=group(pre), since=group(war), since_without_worst=round(float(since["Oil"].corr(since.Nifty)), 2), before_last60=round(float(pre.iloc[-60:]["Oil"].corr(pre.iloc[-60:].Nifty)), 2), recent=dict(link=round(float(war.iloc[-40:]["Oil"].corr(war.iloc[-40:].Nifty)), 2), n=40), worst=rows, base=base, days=days)
 if __name__ == "__main__":
     from india import yahoo
     S = {}
@@ -53,5 +53,5 @@ if __name__ == "__main__":
         S[n] = yahoo(s); time.sleep(.4)
     T, src = table(S)
     for n, x in S.items():
-        if n != "Nifty 50": T[n] = 100*(x.reindex(T.index).pct_change(fill_method=None) if n in ("India VIX", "Banks", "IT", "Auto", "Consumer goods", "Pharma", "Metals", "Real estate", "Energy") else x.pct_change(fill_method=None).reindex(T.index))
+        if n != "Nifty 50": T[n] = 100*(x.reindex(T.index).pct_change(fill_method=None) if n in ("India VIX", "Banks", "IT", "Auto", "Consumer goods", "Pharma", "Metals", "Real estate", "Energy") else x.reindex(x.index.union(T.index)).ffill().reindex(T.index).pct_change(fill_method=None))      # Asian markets at their own earlier close, over the same dates as the Nifty
     T.round(4).to_csv("data/clock.csv"); json.dump(dict(drivers(prepare(T)), sources=src), open("docs/drivers.json", "w"), separators=(",", ":"), allow_nan=False); print(src, T.shape)

@@ -32,6 +32,9 @@ jobs:
       - name: India desk
         run: python india.py
         continue-on-error: true
+      - name: World moves between Mumbai closes
+        run: python clock.py
+        continue-on-error: true
       - name: Who bought, who sold
         run: python flows.py
         continue-on-error: true

@@ -1,6 +1,16 @@
 # Log
 Newest first. Only add.
 
+## 25 December 2026, dashboard and chain of whys
+- **Owner:** asked for a chain of whys on big moves, and said the page looked like a boring log book.
+- **Web designer and programmer:** rebuilt the page as a dashboard. The old page is now `records.html`. A new job refreshes prices and headlines about every half hour.
+- **Researcher:** built two chains, 24 December and 19 March 2026.
+- **Skeptic:** refused the first draft with eight faults. The worst: the Taiwan check used a measure that leans negative by construction, and the HDFC Bank shock was given too much weight.
+- **Rule broken:** three tests were run in December against a limit of one a month. No new test before February 2027.
+- **Finding:** the shelter idea is a guess, now waiting for 60 new sessions.
+- **Data analyst:** added who bought and who sold, from the MSE exchange and NSDL. The Skeptic refused the first wording for reading too much into net totals. Its points were fixed but not rechecked. Its figure for December (₹21,812 crore, second-hand) was not used, because NSDL's daily and yearly tables both give about ₹31,958 crore.
+- **Owner's decision, 25 December:** the chains were refused twice, over small points since fixed. The owner chose to publish the dashboard, both chains and the money data.
+
 ## 25 December 2026, first run
 - **CEO:** appointed the team. Used four agents: Researcher, a blind labeller (as Data analyst), Skeptic, and Claude doing the building.
 - **Researcher:** sourced 2 of 7 unexplained shocks (May 2011, July 2012). Found nothing usable for the other five.

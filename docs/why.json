@@ -1,0 +1,317 @@
+{
+ "note": "Each chain stops when the next why cannot be checked with evidence.",
+ "cases": [
+  {
+   "id": "nifty-2026-12-24",
+   "date": "2026-12-24",
+   "title": "Nifty falls 0.96% while Asia rises",
+   "short": "24 Dec fall",
+   "gate": "Is it even unusual? The size is not: the Nifty moves this much on about one day in three. The odd part is that India fell while the US, Taiwan and Korea rose. So we ask, but hold the answer loosely.",
+   "steps": [
+    {
+     "q": "Why did the Nifty fall?",
+     "a": "IT shares fell 2.4% and consumer goods 2.1%, and both have large companies in the Nifty. Car makers fell 1.6%. Most sectors slipped, but banks were flat and the market's fear gauge, India VIX, fell, so it did not look like panic.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Our live data",
+       "https://github.com/hellen0605/shock-desk/blob/main/docs/pulse.json"
+      ],
+      [
+       "The Week",
+       "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      ]
+     ]
+    },
+    {
+     "q": "Who was selling?",
+     "a": "On balance, foreign funds sold ₹1,855 crore and Indian funds bought ₹2,211 crore. Everyone else together sold about ₹356 crore. These are provisional net totals. They do not show who pushed the price down, or whether one big seller is hidden inside a group.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "money": {
+      "fii": -1855.15,
+      "dii": 2211.2,
+      "to": "2026-12-15",
+      "sectors": [
+       "Information Technology",
+       "Fast Moving Consumer Goods",
+       "Financial Services"
+      ]
+     },
+     "test": "If foreigners were leaving these shares, sector figures for that week should show net selling of IT and consumer goods.",
+     "held": null,
+     "result": "Those figures are not out until January. Foreign funds were net buyers of both from 1 to 15 December, but that stops nine days before the fall. Daily totals show them selling about ₹12,000 crore net on 21 and 22 December, though not which shares.",
+     "src": [
+      [
+       "MSE exchange",
+       "https://www.msei.in/downloads/equity-reports/fii-dii-activities"
+      ],
+      [
+       "NSDL",
+       "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html"
+      ],
+      [
+       "India IPO, 21 Dec",
+       "https://www.indiaipo.in/news/detail/fiis-end-5-day-buying-streak-offload-rs-9430-cr-diis-buy-rs-7655-crore"
+      ],
+      [
+       "The Week, 23 Dec",
+       "https://www.theweek.in/news/biz-tech/2026/12/23/sensex-nifty-hit-one-month-lows.html"
+      ]
+     ]
+    },
+    {
+     "q": "Why did investors sell those?",
+     "a": "News reports blame US inflation. The US central bank's preferred measure came in at 3.8%, just above the 3.7% forecast, which kept fears of another rate rise alive. Indian IT firms earn much of their money from US companies.",
+     "verdict": "part",
+     "place": "New York",
+     "loc": [
+      -74,
+      40.7
+     ],
+     "test": "US shares should have fallen on the same news.",
+     "held": false,
+     "result": "They rose 0.8% that day. Taiwan and Korea rose the next day too. So this cannot be the whole reason.",
+     "src": [
+      [
+       "The Week",
+       "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      ],
+      [
+       "Invezz",
+       "https://invezz.com/news/2026/12/23/us-inflation-rises-3-8-in-november-keeping-fed-rate-hikes-in-focus/"
+      ],
+      [
+       "TLDR Daily News",
+       "https://tldrdailynews.com/news/business/economy/november-pce-inflation-hits-38percent-high-reinforcing-expectations-for-january-fed-rate-hike-yy4olhvdwt"
+      ],
+      [
+       "Our live data",
+       "https://github.com/hellen0605/shock-desk/blob/main/docs/pulse.json"
+      ]
+     ]
+    },
+    {
+     "q": "Then why did India fall alone?",
+     "a": "Our best guess: India had become a shelter from the AI boom. In November, foreign investors pulled $42.8 billion out of Taiwan and Korea and put a record $16.7 billion into India. When chip shares bounce, that money may have a reason to go back.",
+     "verdict": "likely",
+     "place": "Taipei",
+     "loc": [
+      121.5,
+      25
+     ],
+     "test": "The Nifty should tend to move opposite to Taiwan's market, and foreign money should be leaving India.",
+     "held": null,
+     "result": "The two used to rise together (+0.35), and over the 60 shared sessions to 24 December they leaned opposite, weakly (−0.27). But foreign money has slowed, not left. It put in a net ₹84,292 crore from 1 to 15 November and ₹72,197 crore from 16 to 30 November. December's reports show about ₹32,000 crore up to the 24th, nearly half of it in new share issues. And a US-China trade truce the day before may have lifted Taiwan and Korea more than India. Only new sessions can settle it.",
+     "src": [
+      [
+       "Reuters, 10 Dec",
+       "https://srnnews.com/asian-equities-see-third-month-of-foreign-outflows-as-investors-reassess-ai-bets/"
+      ],
+      [
+       "AP",
+       "https://www.wsls.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+      ],
+      [
+       "Our live data",
+       "https://github.com/hellen0605/shock-desk/blob/main/docs/pulse.json"
+      ],
+      [
+       "NSDL",
+       "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+      ]
+     ]
+    },
+    {
+     "q": "Go back to the reason in the news. Why are US rates a threat at all?",
+     "a": "The US central bank raised rates in September and again in December. Fuel costs from the Iran war pushed inflation up, along with tariffs and strong US demand.",
+     "verdict": "solid",
+     "place": "Washington",
+     "loc": [
+      -77,
+      38.9
+     ],
+     "src": [
+      [
+       "Quartz",
+       "https://qz.com/a-timeline-of-how-the-fed-went-from-its-dec-2025-cut-to-a-second-hike"
+      ]
+     ]
+    },
+    {
+     "q": "Why is fuel still expensive?",
+     "a": "The Strait of Hormuz is nearly empty. Our count shows 3.7 ships a day in the week to 20 December. It was 58 a day in January and 78 in February, just before the war. Ships that switch off their trackers are missed.",
+     "verdict": "solid",
+     "place": "Strait of Hormuz",
+     "loc": [
+      56.4,
+      26.6
+     ],
+     "src": [
+      [
+       "IMF PortWatch, our count",
+       "https://github.com/hellen0605/shock-desk/blob/main/docs/data.json"
+      ]
+     ]
+    }
+   ],
+   "root": "We do not know for sure. Reports blame US inflation and rate fears, and the Hormuz crisis is one reason those are high. But that does not explain why India fell while others rose. Money leaving its Indian shelter is our best guess, and it is not proven.",
+   "wrong": "If Taiwan falls hard several times and the Nifty falls with it, the shelter idea is wrong.",
+   "sure": "Low"
+  },
+  {
+   "id": "nifty-2026-03-19",
+   "date": "2026-03-19",
+   "title": "Nifty crashes 3.26%, its worst day of 2026 so far",
+   "short": "19 March crash",
+   "gate": "Is it even unusual? Yes. The fall was about four times the Nifty's normal daily move. This one needs a reason.",
+   "steps": [
+    {
+     "q": "Why did the Nifty crash?",
+     "a": "Oil jumped, and nearly everything fell: all 16 sectors closed lower. On top of that, HDFC Bank, one of the heaviest shares in the index, fell over 5% after its chairman resigned suddenly.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "test": "If HDFC Bank were the main cause, banks should have fallen much more than the rest.",
+     "held": false,
+     "result": "Banks fell 3.4%, about the same as the Nifty's 3.26% and less than car makers at 4.3%. So the bank shock looks like the smaller part. Our daily split cannot settle it, because it does not count oil's jump on the day itself.",
+     "src": [
+      [
+       "Multibagg AI",
+       "https://www.multibagg.ai/market-pulse/articles/sensex-nifty-crash-hdfc-oil-cmmxfog1h6eqcs30jli81pm93"
+      ],
+      [
+       "Our live data",
+       "https://github.com/hellen0605/shock-desk/blob/main/pulse.py"
+      ]
+     ]
+    },
+    {
+     "q": "Who was selling?",
+     "a": "Foreign funds, heavily. They sold a net ₹7,558 crore that day. Indian funds bought about half of it, and everyone else, such as small investors and brokers, bought the rest.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "money": {
+      "fii": -7558.19,
+      "dii": 3863.96,
+      "to": "2026-03-31",
+      "sectors": [
+       "Financial Services",
+       "Automobile and Auto Components",
+       "Construction",
+       "Information Technology"
+      ]
+     },
+     "test": "If the HDFC Bank news started the foreign exit from banks, the selling of financial shares should begin only after it.",
+     "held": false,
+     "result": "They sold ₹31,831 crore of financial shares from 1 to 15 March, before the news, and ₹28,824 crore from 16 to 31 March. The exit from banks was already under way, soon after the war began. These totals cannot show how much the news added on 19 March itself.",
+     "src": [
+      [
+       "Exchange table, copied by SGX Nifty",
+       "https://sgxnifty.org/2026/03/19/india-after-market-data-19-mar-2026/"
+      ],
+      [
+       "NSDL",
+       "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Mar312026.html"
+      ]
+     ]
+    },
+    {
+     "q": "Why did oil jump?",
+     "a": "Iranian missiles badly damaged Ras Laffan in Qatar, the world's largest gas export hub. Brent briefly touched $119 a barrel, but by that evening it had given back most of the jump.",
+     "verdict": "solid",
+     "place": "Ras Laffan, Qatar",
+     "loc": [
+      51.55,
+      25.9
+     ],
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/03/19/oil-jumps-iran-strikes-qatar-lng-facility-supply-worries.html"
+      ],
+      [
+       "S&P Global",
+       "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/031926-factbox-volley-of-attacks-on-gulf-energy-sites-sends-prices-soaring"
+      ]
+     ]
+    },
+    {
+     "q": "Why did Iran strike Qatar?",
+     "a": "It was reported as retaliation. On 18 March Israel had struck South Pars, Iran's side of a giant gas field it shares with Qatar. Qatar's defence ministry said an Iranian missile then hit Ras Laffan.",
+     "verdict": "solid",
+     "place": "South Pars, Iran",
+     "loc": [
+      52.6,
+      27.5
+     ],
+     "src": [
+      [
+       "The National",
+       "https://www.thenationalnews.com/business/energy/2026/03/19/oil-prices-surge-after-strikes-on-major-middle-east-energy-infrastructure-sites/"
+      ]
+     ]
+    },
+    {
+     "q": "Why were energy sites targets at all?",
+     "a": "The US and Israel had been at war with Iran since 28 February, and Hormuz was already mostly blocked. Energy sites around the Gulf became targets, including in Qatar and the UAE, which were not the ones that struck Iran's gas field.",
+     "verdict": "likely",
+     "place": "Tehran",
+     "loc": [
+      51.4,
+      35.7
+     ],
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/3/18/oil-prices-surge-after-israeli-strike-on-iran-gasfield-irans-threats"
+      ],
+      [
+       "Wikipedia",
+       "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      ],
+      [
+       "The National",
+       "https://www.thenationalnews.com/business/energy/2026/03/19/oil-prices-surge-after-strikes-on-major-middle-east-energy-infrastructure-sites/"
+      ]
+     ]
+    },
+    {
+     "q": "Why does that hurt India so much?",
+     "a": "Before the war, about 45% of India's imported crude oil came through Hormuz. So did half of its imported liquefied gas and 90% of its imported cooking gas. When Gulf supply is hit, India pays more for fuel, and the cost reaches the rupee, prices and profits.",
+     "verdict": "solid",
+     "place": "New Delhi",
+     "loc": [
+      77.2,
+      28.6
+     ],
+     "src": [
+      [
+       "Wikipedia",
+       "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+      ]
+     ]
+    }
+   ],
+   "root": "A war over Gulf energy looks like the main cause. The HDFC Bank shock made it worse, but it looks like the smaller part.",
+   "wrong": "We cannot separate the causes cleanly. If other big oil importers' markets had barely moved that day, the war would explain less than we think.",
+   "sure": "Medium"
+  }
+ ]
+}

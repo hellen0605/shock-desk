@@ -2,9 +2,11 @@
 The CEO keeps this list. Top item first. Move finished items to the bottom with the date.
 
 ## Next
+0. **Researcher, every weekly run.** Open one new case in `docs/why.json`, following `team/WHY.md`. Start with the largest day under `big` in `docs/pulse.json` that has none: 23 March 2026.
+0. **Statistician.** The India against AI finding (Nifty and Taiwan) is idea 3 in `IDEAS.csv`. `pulse.py` tests it by itself on sessions after 24 December 2026. Do not call it confirmed before 60 of them. December's one new test is used up three times over, so register no new test before February 2027.
 1. **Researcher, milestone 1.** Five shocks still have no source: 1993-09-07, 1996-01-12, 1997-10-03, 1998-06-12, 2000-09-14. Unchecked leads: Oil & Gas Journal archive for 1997 and 1998, and the 1996 and 1998 oil market chronologies. If nothing credible turns up in two runs, leave them as unknown and drop the task.
-2. **Data analyst, milestone 3.** Find a free official history of foreign and domestic fund flows. NSDL showed a maintenance page on 25 December 2026. Do not use sources that block programs.
-3. **Statistician, milestone 4.** Write, before looking at any result, a fair test of "fear fades, a real loss lasts" on a market other than Brent. Enter it in `IDEAS.csv` first. Earliest run: January 2027, since the rule is one new test a month.
+2. **Data analyst, milestone 3.** `flows.py` now records official daily figures from 24 December 2026 and two years of foreign buying by sector. Next: a free official source for older daily figures. NSE does not answer our job, so leave it alone. When NSDL posts 16 to 31 December, check whether foreigners sold IT and consumer goods, and update the 24 December chain.
+3. **Statistician, milestone 4.** Write, before looking at any result, a fair test of "fear fades, a real loss lasts" on a market other than Brent. Enter it in `IDEAS.csv` first. Earliest run: February 2027, because three tests were run in December.
 4. **India analyst, milestone 5.** Design the weekly scored call: the question, the odds, the simple guess it must beat, and how it is settled. Then start `data/calls.csv`.
 5. **Data analyst, milestone 2.** Compare Indian shares after shocks with world shares after the same shocks, so a global crash is not mistaken for an India effect.
 

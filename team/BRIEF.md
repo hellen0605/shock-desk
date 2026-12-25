@@ -23,5 +23,8 @@ A source is `["Name, date", "https link"]`. For our own numbers, link the file a
 - **Futures and spot prices differ.** Say which one is quoted.
 - No advice on trades. No price targets.
 
+## If the market made a big move
+Read `docs/pulse.json`. It has the latest prices, the split of each day into world and India, and any alerts. If there is an alert, open a case as `team/WHY.md` describes, and publish it with the brief.
+
 ## Before publishing
 A separate agent, the Skeptic, checks every claim against its link, using the files and not the writer's explanation. Fix what it finds and ask once more. If it refuses twice, do not publish: keep the last brief, and write what was wrong in `LOG.md`. `made_by` may say it was checked only if it was approved.

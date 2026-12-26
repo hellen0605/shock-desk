@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-25T16:25:31+00:00",
+ "updated": "2026-12-26T08:50:29+00:00",
  "sources": [
   {
    "name": "Brent oil price",
    "through": "2026-12-22",
-   "lag_days": 3,
+   "lag_days": 4,
    "limit": 10,
    "ok": true,
    "error": null
   },
   {
    "name": "VIX fear gauge",
-   "through": "2026-12-23",
+   "through": "2026-12-24",
    "lag_days": 2,
    "limit": 7,
    "ok": true,
@@ -20,7 +20,7 @@
   {
    "name": "Rupee per dollar",
    "through": "2026-12-18",
-   "lag_days": 7,
+   "lag_days": 8,
    "limit": 14,
    "ok": true,
    "error": null
@@ -28,7 +28,7 @@
   {
    "name": "Hormuz ship traffic",
    "through": "2026-12-20",
-   "lag_days": 5,
+   "lag_days": 6,
    "limit": 12,
    "ok": true,
    "error": null

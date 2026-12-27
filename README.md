@@ -25,6 +25,7 @@ A free, self-updating page that forecasts how much oil will swing over the next 
 - `india.py` builds `docs/india.json`: how Indian shares, sectors, the rupee and India VIX stand, and how they moved around past oil shocks.
 - `team/` holds the AI team's charter, roles, tasks, log and brief rules. `check_brief.py` checks the brief's format.
 
+- `team/CALLS.md` sets the rules of the weekly scored call. `team/CHECKS.md` lists number checks written down before they were run.
 - `docs/index.html` is the dashboard and `docs/records.html` the record of tests and past shocks.
 - `docs/why.json` holds the chains of whys. `team/WHY.md` explains the method.
 - `pulse.py` builds `docs/pulse.json` (prices, the daily split of the Nifty, headlines). The "Live pulse" job runs it about every half hour.

@@ -27,9 +27,10 @@ def headlines():
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25) as f: raw = f.read(3_000_000)
             if b"<!ENTITY" in raw: raise ValueError("feed not accepted")
-            n = 0
+            n = undated = 0
             for it in ET.fromstring(raw).iter("item"):
                 t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape(it.findtext("title") or ""))).strip()[:180]; k = (it.findtext("link") or "").strip(); d = it.findtext("pubDate")
+                undated += not d
                 if not t or not k.startswith("https://") or not d: continue
                 try: at = parsedate_to_datetime(d)
                 except Exception: continue
@@ -37,7 +38,7 @@ def headlines():
                 low = " "+t.lower()+" "; tags = [w for w, p in WORDS.items() if re.search(p, low)]; pl = next((p for p in PLACE if re.search(r"\b"+re.escape(p.strip()), low)), None)
                 n += 1
                 if -1 <= age <= 72 and tags and (pl or "shares" in tags): out.append(dict(t=t, u=k, s=name, at=at.astimezone(timezone.utc).isoformat(timespec="minutes"), tags=tags, at_place=PLACE[pl] if pl else None))
-            health.append(dict(name=name, ok=n > 0, n=n))
+            health.append(dict(name=name, ok=n > 0, n=n, undated=undated))
         except Exception as e: health.append(dict(name=name, ok=False, error=type(e).__name__+" "+str(getattr(e, "code", ""))))
     out.sort(key=lambda h: h["at"], reverse=True); keep, per, seen = [], {}, set()
     for h in out:

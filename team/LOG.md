@@ -1,6 +1,18 @@
 # Log
 Newest first. Only add.
 
+## 27 December 2026, weekly run
+- **Health:** all four main sources are within their limits, and the daily job ran every day. No brief is out yet because the daily task was created on 25 December and first runs on Monday 28 December. Mumbai has not traded since 24 December. One headline feed (PIB, the Indian government) has never worked; a small change now records why.
+- **CEO, as Researcher:** opened the case for 23 November 2026, with two reading agents. Three checks were written down and committed first (`CHECKS.md`).
+- **Finding:** 23 November is the only one of the year's 12 worst days when oil, US shares, Asian shares, US rates and the rupee were all within a normal day's swing. Foreign funds were net buyers of shares that day, and the Nifty regained the loss in the next session. The cause may lie in India, but we could not show what it was.
+- **Failed:** the profit-taking check (-0.19 against a bar of -0.5). Metals and real estate did not fit.
+- **Lead settled:** seven ship attack reports that weekend was an unusually high count, but oil made only an ordinary move.
+- **Statistician's job, done by the CEO:** designed the weekly scored call (`CALLS.md`). No call made yet.
+- **Skeptic:** refused both items at first. The case overstated the attack count, left out the interest rate explanation and claimed too much in its ending. The first call design could be beaten by always saying 50%, and calls could be skipped. All fixed, and both approved on the second look. Its later small wording points were applied after that.
+- **Tests:** none run, none registered.
+- **Agents and web:** three reading agents and the Skeptic, about 31 web calls. No role appointed or dismissed.
+- **Forecasts:** 1 made, 0 scored.
+
 ## 25 December 2026, dashboard and chain of whys
 - **Owner:** asked for a chain of whys on big moves, and said the page looked like a boring log book.
 - **Web designer and programmer:** rebuilt the page as a dashboard. The old page is now `records.html`. A new job refreshes prices and headlines about every half hour.

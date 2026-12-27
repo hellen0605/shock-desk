@@ -30,7 +30,7 @@
     },
     {
      "q": "Who was selling?",
-     "a": "On balance, foreign funds sold ₹1,855 crore and Indian funds bought ₹2,211 crore. Everyone else together sold about ₹356 crore. These are provisional net totals. They do not show who pushed the price down, or whether one big seller is hidden inside a group.",
+     "a": "On balance, foreign funds sold \u20b91,855 crore and Indian funds bought \u20b92,211 crore. Everyone else together sold about \u20b9356 crore. These are provisional net totals. They do not show who pushed the price down, or whether one big seller is hidden inside a group.",
      "verdict": "solid",
      "place": "Mumbai",
      "loc": [
@@ -49,7 +49,7 @@
      },
      "test": "If foreigners were leaving these shares, sector figures for that week should show net selling of IT and consumer goods.",
      "held": null,
-     "result": "Those figures are not out until January. Foreign funds were net buyers of both from 1 to 15 December, but that stops nine days before the fall. Daily totals show them selling about ₹12,000 crore net on 21 and 22 December, though not which shares.",
+     "result": "Those figures are not out until January. Foreign funds were net buyers of both from 1 to 15 December, but that stops nine days before the fall. Daily totals show them selling about \u20b912,000 crore net on 21 and 22 December, though not which shares.",
      "src": [
       [
        "MSE exchange",
@@ -111,7 +111,7 @@
      ],
      "test": "The Nifty should tend to move opposite to Taiwan's market, and foreign money should be leaving India.",
      "held": null,
-     "result": "The two used to rise together (+0.35), and over the 60 shared sessions to 24 December they leaned opposite, weakly (−0.27). But foreign money has slowed, not left. It put in a net ₹84,292 crore from 1 to 15 November and ₹72,197 crore from 16 to 30 November. December's reports show about ₹32,000 crore up to the 24th, nearly half of it in new share issues. And a US-China trade truce the day before may have lifted Taiwan and Korea more than India. Only new sessions can settle it.",
+     "result": "The two used to rise together (+0.35), and over the 60 shared sessions to 24 December they leaned opposite, weakly (\u22120.27). But foreign money has slowed, not left. It put in a net \u20b984,292 crore from 1 to 15 November and \u20b972,197 crore from 16 to 30 November. December's reports show about \u20b932,000 crore up to the 24th, nearly half of it in new share issues. And a US-China trade truce the day before may have lifted Taiwan and Korea more than India. Only new sessions can settle it.",
      "src": [
       [
        "Reuters, 10 Dec",
@@ -169,6 +169,193 @@
    "sure": "High that it was not oil or US rates. Low on what it was"
   },
   {
+   "id": "nifty-2026-11-23",
+   "date": "2026-11-23",
+   "title": "Nifty falls 1.75% while foreigners buy shares",
+   "short": "23 Nov fall",
+   "gate": "Is it even unusual? Yes, about twice a normal day. Among the year's 12 worst days, it is the only one when oil, US shares, Asian shares, US rates and the rupee all moved less than a normal day's swing over the same hours.",
+   "steps": [
+    {
+     "q": "Why did the Nifty fall?",
+     "a": "Of the sectors we track, metals fell most (3.7%), then banks (3.2%) and energy (1.8%). IT rose 1.7%. The Nifty opened higher, nearly touched 26,000, then slid. The fear gauge, India VIX, jumped during the day but closed only 2% up.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/0c2f90a/data/clock.csv"
+      ],
+      [
+       "Moneycontrol",
+       "https://www.tradingview.com/news/moneycontrol:32ed4db0e094b:0-bank-nifty-crashes-over-2-000-points-plunges-3-1-hdfc-bank-icici-bank-axis-bank-sbi-among-top-losers/"
+      ],
+      [
+       "INDmoney",
+       "https://www.indmoney.com/blog/stocks/why-indian-stock-market-fell"
+      ],
+      [
+       "Upstox",
+       "https://upstox.com/news/market-news/stocks/nifty-50-sensex-fall-1-india-vix-jumps-nearly-8-key-factors-explained/article-203852/"
+      ]
+     ]
+    },
+    {
+     "q": "Was it oil, or the attacks on ships?",
+     "a": "Probably not mainly. Official reports list seven attacks near the Strait of Hormuz between the two Mumbai closes, an unusually high number. Three were first reported as one incident, and four were reported late. But oil made only an ordinary move.",
+     "verdict": "no",
+     "place": "Strait of Hormuz",
+     "loc": [
+      56.4,
+      26.6
+     ],
+     "test": "Oil should have jumped by at least a normal day's swing, about 2.6%, over the same hours.",
+     "held": false,
+     "result": "Brent rose 1.8% and US crude 2.7%. We use the smaller of the two, so it did not reach the bar. No other Friday-to-Monday gap of the war had seven attacks, though a four-day weekend in October did. Oil may still have added a little. This is one case, not a test of attacks.",
+     "src": [
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/0c2f90a/data/clock.csv"
+      ],
+      [
+       "Ship attack log",
+       "https://github.com/hellen0605/shock-desk/blob/0c2f90a/data/attacks.csv"
+      ],
+      [
+       "Checks written down first",
+       "https://github.com/hellen0605/shock-desk/blob/b3d476c/team/CHECKS.md"
+      ]
+     ]
+    },
+    {
+     "q": "Were foreigners selling?",
+     "a": "Not in the share market that day. Foreign funds bought a net \u20b95,673 crore of shares, and Indian funds sold a net \u20b92,760 crore. These are provisional totals. One report blames weak foreign sentiment, which these figures do not support. They leave out futures.",
+     "verdict": "solid",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "money": {
+      "fii": 5672.99,
+      "dii": -2760.12,
+      "to": "2026-11-30",
+      "sectors": [
+       "Financial Services",
+       "Metals & Mining",
+       "Information Technology"
+      ]
+     },
+     "src": [
+      [
+       "Kotak Neo",
+       "https://www.kotakneo.com/news/market-news/foreign-investors-extend-16-session-buying-streak-with-5672-crore-inflows-as-markets-fall/"
+      ],
+      [
+       "MarketsEasy",
+       "https://marketseasy.in/blog/why-sensex-crashed-23-november-2026-fii-buying"
+      ],
+      [
+       "DD India",
+       "https://ddindia.co.in/2026/11/sensex-sheds-1484-points-nifty-drops-below-25400-amid-heavy-selling-in-banking-metal-stocks/"
+      ],
+      [
+       "NSDL, our copy",
+       "https://github.com/hellen0605/shock-desk/blob/0c2f90a/docs/flows.json"
+      ]
+     ]
+    },
+    {
+     "q": "Was India catching up with Friday's crash abroad?",
+     "a": "Partly, perhaps. By Mumbai's close on Friday, US share futures were down 3.7% and Asian markets 4.6% on average, yet the Nifty rose 1.1% that day. One report blames Friday's global sell-off for Monday's fall.",
+     "verdict": "part",
+     "place": "New York",
+     "loc": [
+      -74,
+      40.7
+     ],
+     "test": "Technology shares led the crash abroad, so Indian IT should have fallen on Monday.",
+     "held": false,
+     "result": "IT was the best of our eight sectors. That counts against a late reaction, but does not rule it out.",
+     "src": [
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/0c2f90a/data/clock.csv"
+      ],
+      [
+       "DD India",
+       "https://ddindia.co.in/2026/11/sensex-sheds-1484-points-nifty-drops-below-25400-amid-heavy-selling-in-banking-metal-stocks/"
+      ]
+     ]
+    },
+    {
+     "q": "Why did banks fall?",
+     "a": "Most reports say profit-taking: bank shares had risen 18% in three weeks, and monthly contracts expired that day. Reports also cite fear of higher US rates and banks' funding costs. US bonds were flat in those hours, which is evidence against new US rate fear. We have not checked Indian bonds.",
+     "verdict": "part",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "test": "If it was profit-taking, the sectors that had risen most since 30 October should have fallen most.",
+     "held": false,
+     "result": "The link across eight sectors was \u22120.19, and we had asked for \u22120.5. Banks and IT fit; real estate and metals do not. Without metals it is \u22120.54, but we looked at that only afterwards, so it does not count.",
+     "src": [
+      [
+       "DSIJ",
+       "https://insights.dsij.in/dsijarticledetail/bank-nifty-falls-over-2-heads-for-sharpest-single-day-fall-in-four-months-five-key-reasons-60563"
+      ],
+      [
+       "MarketsEasy",
+       "https://marketseasy.in/blog/why-sensex-crashed-23-november-2026-fii-buying"
+      ],
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/0c2f90a/data/clock.csv"
+      ],
+      [
+       "Checks written down first",
+       "https://github.com/hellen0605/shock-desk/blob/b3d476c/team/CHECKS.md"
+      ]
+     ]
+    },
+    {
+     "q": "Why did metals fall?",
+     "a": "Tata Steel fell about 8% after announcing it would buy a controlling stake in the pipe maker APL Apollo. That probably explains part of it. One report also mentions lower metal prices. Metals fell another 2.0% in the next session, when the Nifty rose.",
+     "verdict": "likely",
+     "place": "Mumbai",
+     "loc": [
+      72.8,
+      18.9
+     ],
+     "src": [
+      [
+       "Kotak Neo",
+       "https://www.kotakneo.com/news/stocks/tata-steel-to-acquire-266-percent-stake-in-apl-apollo-through-32266-crore-deal-and-open-offer/"
+      ],
+      [
+       "Upstox",
+       "https://upstox.com/news/market-news/stocks/nifty-50-sensex-fall-1-india-vix-jumps-nearly-8-key-factors-explained/article-203852/"
+      ],
+      [
+       "MarketsEasy",
+       "https://marketseasy.in/blog/why-sensex-crashed-23-november-2026-fii-buying"
+      ],
+      [
+       "Our matched-hours data",
+       "https://github.com/hellen0605/shock-desk/blob/0c2f90a/data/clock.csv"
+      ]
+     ]
+    }
+   ],
+   "root": "We found no world move in those hours big enough to explain it, so the cause may lie in India. Banks and metals fell most, but our profit-taking check failed. The Nifty regained all of it in the next session, on 25 November. Banks, metals and energy did not.",
+   "wrong": "If bank shares in other countries fell as hard in the same hours, the cause lies abroad. We have not checked that yet.",
+   "sure": "Fairly high that oil was not the main cause. Low on what was"
+  },
+  {
    "id": "nifty-2026-03-19",
    "date": "2026-03-19",
    "title": "Nifty crashes 3.26%, its worst day of 2026 so far",
@@ -204,7 +391,7 @@
     },
     {
      "q": "Who was selling?",
-     "a": "Foreign funds, heavily. They sold a net ₹7,558 crore that day. Indian funds bought about half of it, and everyone else, such as small investors and brokers, bought the rest.",
+     "a": "Foreign funds, heavily. They sold a net \u20b97,558 crore that day. Indian funds bought about half of it, and everyone else, such as small investors and brokers, bought the rest.",
      "verdict": "solid",
      "place": "Mumbai",
      "loc": [
@@ -224,7 +411,7 @@
      },
      "test": "If the HDFC Bank news started the foreign exit from banks, the selling of financial shares should begin only after it.",
      "held": false,
-     "result": "They sold ₹31,831 crore of financial shares from 1 to 15 March, before the news, and ₹28,824 crore from 16 to 31 March. The exit from banks was already under way, soon after the war began. These totals cannot show how much the news added on 19 March itself.",
+     "result": "They sold \u20b931,831 crore of financial shares from 1 to 15 March, before the news, and \u20b928,824 crore from 16 to 31 March. The exit from banks was already under way, soon after the war began. These totals cannot show how much the news added on 19 March itself.",
      "src": [
       [
        "Exchange table, copied by SGX Nifty",
@@ -397,7 +584,7 @@
    "steps": [
     {
      "q": "Was oil at the scene?",
-     "a": "Yes. Oil rose at least 4.3% between the two Mumbai closes, with Brent near $116. Foreign funds sold about ₹4,367 crore of shares.",
+     "a": "Yes. Oil rose at least 4.3% between the two Mumbai closes, with Brent near $116. Foreign funds sold about \u20b94,367 crore of shares.",
      "verdict": "solid",
      "place": "Mumbai",
      "loc": [
@@ -420,7 +607,7 @@
     },
     {
      "q": "Why did banks fall more?",
-     "a": "The Reserve Bank had capped each bank's open currency position at $100 million. Traders expected banks to lose ₹3,000 to 4,000 crore closing out those bets.",
+     "a": "The Reserve Bank had capped each bank's open currency position at $100 million. Traders expected banks to lose \u20b93,000 to 4,000 crore closing out those bets.",
      "verdict": "solid",
      "place": "RBI, Mumbai",
      "loc": [
@@ -642,7 +829,7 @@
     },
     {
      "q": "Who was selling?",
-     "a": "Foreign funds. They sold a net ₹52,703 crore of Indian shares from 1 to 15 March, most of it banks and finance.",
+     "a": "Foreign funds. They sold a net \u20b952,703 crore of Indian shares from 1 to 15 March, most of it banks and finance.",
      "verdict": "solid",
      "place": "Mumbai",
      "loc": [
@@ -670,7 +857,7 @@
      },
      "test": "If they were leaving because of the war, the selling should start with it.",
      "held": null,
-     "result": "They were small net buyers (₹2,940 crore) from 16 to 28 February, so the selling restarted with the war. But they had also sold ₹35,960 crore in January, before it."
+     "result": "They were small net buyers (\u20b92,940 crore) from 16 to 28 February, so the selling restarted with the war. But they had also sold \u20b935,960 crore in January, before it."
     },
     {
      "q": "Why did oil jump?",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:22:20+00:00",
+ "updated": "2026-12-27T12:26:15+00:00",
  "sources": [
   {
    "name": "Brent oil price",
@@ -27,11 +27,11 @@
   },
   {
    "name": "Hormuz ship traffic",
-   "through": null,
-   "lag_days": null,
-   "limit": 10,
-   "ok": false,
-   "error": "RuntimeError: PortWatch error 429"
+   "through": "2026-12-20",
+   "lag_days": 7,
+   "limit": 12,
+   "ok": true,
+   "error": null
   }
  ],
  "now": {
@@ -42,7 +42,11 @@
   "no_change": 58.46,
   "usual": 27.07
  },
- "hormuz": null,
+ "hormuz": {
+  "through": "2026-12-20",
+  "recent": 3.7,
+  "normal": 92.9
+ },
  "forecasts": 1,
  "settled": 0
 }

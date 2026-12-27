@@ -21,7 +21,7 @@ The CEO keeps this list. Top item first. Move finished items to the bottom with 
 - Two cause labels are disputed, so they are left out of the pattern count: 2025-04-07 and 2026-07-23.
 - The 2011 and 2012 causes explain the last day of each move, not all five days.
 
-- The India government news feed (PIB) has never given a usable headline. `pulse.py` now counts items without a date, to show why. If most lack a date, drop the feed or find another.
+- No Indian government news feed: PIB's items carry no dates, so it was dropped on 27 December 2026.
 
 ## Done
 - 27 Dec 2026: the case for 23 November, and the design of the weekly scored call (`CALLS.md`).

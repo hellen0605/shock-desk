@@ -87,7 +87,10 @@ def main():
     try:
         h = grab(hormuz); h.to_csv(HZ); hv = hormuz_view(h); source("Hormuz ship traffic", h.index[-1].date(), limit=12)
     except Exception as e:
-        source("Hormuz ship traffic", error=f"{type(e).__name__}: {str(e)[:90]}")
+        h = None      # the source is down or busy: show the last saved count with its own date, and still report the error
+        try: h = pd.read_csv(HZ, index_col=0, parse_dates=True); hv = hormuz_view(h)
+        except Exception: hv = None
+        source("Hormuz ship traffic", h.index[-1].date() if hv else None, error=f"{type(e).__name__}: {str(e)[:90]}", limit=12)
 
     # model: past swings + VIX, exactly the version that won the replay test
     X, y = sd.table(b, {"vix": np.log(v)}, "1990-01-01")

@@ -12,6 +12,8 @@ Newest first. Only add.
 - **Tests:** none run, none registered.
 - **Agents and web:** three reading agents and the Skeptic, about 31 web calls. No role appointed or dismissed.
 - **Forecasts:** 1 made, 0 scored.
+- **After publishing:** all 20 PIB items lacked a date, so the feed was dropped. The Hormuz ship source was busy (error 429) during the publishing run and the page lost its count. `update.py` now shows the last saved count with its date and still reports the error.
+- **Data note:** Yahoo sometimes leaves out hourly oil prices, so a few past oil moves differ between runs (13 July 2026 by 2 points). The oil finding is the same each time: link -0.60, and a fall on 27 of 31 or 28 of 32 jump days.
 
 ## 25 December 2026, dashboard and chain of whys
 - **Owner:** asked for a chain of whys on big moves, and said the page looked like a boring log book.

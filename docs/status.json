@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:02:41+00:00",
+ "updated": "2026-12-28T09:59:14+00:00",
  "sources": [
   {
    "name": "Brent oil price",
@@ -30,8 +30,8 @@
    "through": "2026-12-20",
    "lag_days": 8,
    "limit": 12,
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "RuntimeError: PortWatch error 429"
   }
  ],
  "now": {

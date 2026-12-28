@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-28",
+ "headline": "Indians are being hurt as attacks spread around the Gulf, though oil has slipped just below $90",
+ "risk": "raised",
+ "why": "Tankers are still being hit on the sea route that much Gulf oil uses, Houthi attacks have reached Saudi cities, and Iran says there are no serious talks with the US. That puts Indians in the region and India's oil bill at risk. Oil itself made no big move over the long weekend, and India's fear gauge was low on 24 December.",
+ "why_src": [
+  [
+   "Investing.com via Yahoo Finance, 28 December 2026 India time",
+   "https://finance.yahoo.com/energy/articles/oil-slips-below-90-iran-014053436.html"
+  ],
+  [
+   "Global Oil Shock, 27 December 2026",
+   "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+  ],
+  [
+   "India data, data to 24 December 2026",
+   "https://github.com/hellen0605/shock-desk/blob/0c862544cd148982ed8bbdb6d85e6decc8ec581a/docs/india.json"
+  ],
+  [
+   "BBC headline, 27 December 2026",
+   "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+  ]
+ ],
+ "points": [
+  {
+   "label": "Indian seafarers",
+   "text": "The tanker MT Al Tarf was hit by a projectile off Shinas, Oman, on 24 December. India's foreign ministry said 13 Indians were aboard: eight were brought ashore, three were injured and in treatment, and two were missing. That count is from 24 and 25 December. We found no later official update. These reports do not say who fired.",
+   "src": [
+    [
+     "Deccan Herald, 24 December 2026",
+     "https://www.deccanherald.com/world/west-asia/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast-4266576"
+    ],
+    [
+     "DD India, 25 December 2026",
+     "https://ddindia.co.in/2026/12/india-condemns-attack-on-nicaragua-flagged-tanker-off-oman-8-indian-sailors-rescued-2-missing/"
+    ]
+   ]
+  },
+  {
+   "label": "Riyadh",
+   "text": "Two women were killed in the Saudi capital by debris from an intercepted Houthi missile, a BBC headline says, citing officials. A Siasat headline says 24 people were injured, including an Indian. We saw only the headlines, not the full reports, so we do not know the women's nationalities or how the Indian is doing.",
+   "src": [
+    [
+     "BBC headline, 27 December 2026",
+     "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+    ],
+    [
+     "Siasat headline",
+     "https://www.siasat.com/two-killed-24-injured-including-indian-in-riyadh-missile-incident-3608613/"
+    ],
+    [
+     "Shock Desk prices and headlines, saved 27 December 2026",
+     "https://github.com/hellen0605/shock-desk/blob/0c862544cd148982ed8bbdb6d85e6decc8ec581a/docs/pulse.json"
+    ]
+   ]
+  },
+  {
+   "label": "Gulf attacks",
+   "text": "The UK's maritime agency UKMTO reported more tankers struck by unknown projectiles between 25 and 27 December, with crews safe. Iran's forces said on 27 December that four \"violating\" tankers hit mines near Hormuz. That is Iran's claim, and we found no independent confirmation. The Saudi-led coalition said the Houthis also attacked a transformer at an electricity substation in Jeddah.",
+   "src": [
+    [
+     "Global Oil Shock, 27 December 2026",
+     "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+    ],
+    [
+     "Xinhua via The Peninsula, 27 December 2026",
+     "https://thepeninsulaqatar.com/article/27/12/2026/iran-says-4-violating-oil-tankers-explode-after-hitting-mines-in-hormuz-strait"
+    ]
+   ]
+  },
+  {
+   "label": "Oil and the rupee",
+   "text": "Brent futures for February were about $90 a barrel early on Monday, down 0.9%, after settling at $90.80 on 24 December. They had risen for two weeks in a row. The rupee closed at 92.93 per dollar on 24 December, and was about 0.8% weaker over the week in our data.",
+   "src": [
+    [
+     "Investing.com via Yahoo Finance, 28 December 2026 India time",
+     "https://finance.yahoo.com/energy/articles/oil-slips-below-90-iran-014053436.html"
+    ],
+    [
+     "Global Oil Shock, 27 December 2026",
+     "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+    ],
+    [
+     "HDFC Sky, 24 December 2026",
+     "https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday"
+    ],
+    [
+     "Shock Desk prices and headlines, saved 27 December 2026",
+     "https://github.com/hellen0605/shock-desk/blob/0c862544cd148982ed8bbdb6d85e6decc8ec581a/docs/pulse.json"
+    ]
+   ]
+  },
+  {
+   "label": "Last session, 24 December",
+   "text": "The Nifty fell 0.96% to 25,280 and the Sensex 0.95% to 82,179. Reports blamed worry that sticky US inflation will keep US rates high. One also named high oil prices. Friday was a holiday. At 6:50 am today Nifty futures in GIFT City were up 0.1% at 25,427, though futures and index levels are not directly comparable. Our own data was last refreshed on 27 December.",
+   "src": [
+    [
+     "KC Securities, 24 December 2026",
+     "https://kcsecurities.com/news-detail/stock-market-today-24-dec-2026/"
+    ],
+    [
+     "HDFC Sky, 24 December 2026",
+     "https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday"
+    ],
+    [
+     "Upstox, 28 December 2026",
+     "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-signal-gap-up-open-on-dec-28-key-things-to-track/article-205648/"
+    ]
+   ]
+  },
+  {
+   "label": "Foreign and domestic funds",
+   "text": "Foreign funds sold a net ₹9,430 crore on 21 December, after five sessions of buying. They sold ₹2,534 crore on 22 December, bought ₹14 crore on 23 December and sold ₹1,855 crore on 24 December. Domestic funds were net buyers on all four days: ₹7,655, ₹3,331, ₹161 and ₹2,211 crore. These are provisional exchange figures.",
+   "src": [
+    [
+     "Groww daily table, rows for 14 to 24 December 2026",
+     "https://groww.in/fii-dii-data"
+    ],
+    [
+     "QuantsApp, data for 24 December 2026",
+     "https://www.quantsapp.com/fii-dii"
+    ]
+   ]
+  }
+ ],
+ "watch": [
+  "News from India's foreign ministry on the two missing seafarers and on any Indians hurt in Riyadh.",
+  "Whether anyone outside Iran confirms the four mine strikes.",
+  "Whether US and Iranian officials say talks are starting.",
+  "US interest rate signals, which reports blamed for Thursday's fall."
+ ],
+ "watch_src": [
+  [
+   "DD India, 25 December 2026",
+   "https://ddindia.co.in/2026/12/india-condemns-attack-on-nicaragua-flagged-tanker-off-oman-8-indian-sailors-rescued-2-missing/"
+  ],
+  [
+   "Global Oil Shock, 27 December 2026",
+   "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+  ],
+  [
+   "Investing.com via Yahoo Finance, 28 December 2026 India time",
+   "https://finance.yahoo.com/energy/articles/oil-slips-below-90-iran-014053436.html"
+  ],
+  [
+   "KC Securities, 24 December 2026",
+   "https://kcsecurities.com/news-detail/stock-market-today-24-dec-2026/"
+  ]
+ ],
+ "made_by": "Written by Claude as the India analyst and checked by a separate Claude agent"
+}

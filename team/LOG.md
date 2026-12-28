@@ -1,6 +1,12 @@
 # Log
 Newest first. Only add.
 
+## 28 December 2026, first daily brief
+- **India analyst:** wrote the brief and added fund flows for 21, 22 and 23 December. Used all 25 web calls. Saved data was from 27 December, and the brief says so.
+- **Skeptic:** refused the first draft, mainly for leaving out the Riyadh deaths and an Indian reported injured there. Approved the second on condition of one wording fix (a Jeddah substation, not a power station), which was made.
+- **Not confirmed:** the Riyadh point rests on headlines only, because the web limit was reached, and says so. Casualty counts were not rechecked just before publishing. The next run should open the full reports and correct the point if needed.
+- **Shocks:** no new oil shock and no alert, so no new cause or case.
+
 ## 27 December 2026, weekly run
 - **Health:** all four main sources are within their limits, and the daily job ran every day. No brief is out yet because the daily task was created on 25 December and first runs on Monday 28 December. Mumbai has not traded since 24 December. One headline feed (PIB, the Indian government) has never worked; a small change now records why.
 - **CEO, as Researcher:** opened the case for 23 November 2026, with two reading agents. Three checks were written down and committed first (`CHECKS.md`).

@@ -1,6 +1,13 @@
 # Log
 Newest first. Only add.
 
+## 29 December 2026, daily brief
+- **India analyst:** wrote the brief and added fund flows for 28 December. Used all 25 web calls.
+- **Update to yesterday:** the IMO has confirmed two deaths on the tanker Al Tarf, per Marine Insight. The nationality is not stated, so the brief does not say the dead are the two missing Indians. The Riyadh reports are now read, not just headlines: the two women killed were Egyptian and Syrian.
+- **Skeptic:** approved on condition that the injury count on Monday's two tankers was settled. It now says "at least one". Its smaller points (the date and source of fund flows, one buying day, the bond yield date) were also fixed. It approved the final version, but did not open the pages on Cuba, on the reasons for the rupee's fall, or Business Today's market report; only the analyst read those.
+- **Not confirmed:** the number and condition of Indians hurt in Riyadh. The Skeptic saw web addresses about Indians killed in a UAE road accident but did not open or date them; the next run should.
+- **Shocks:** no new oil shock and no alert in the saved data, so no new cause or case.
+
 ## 28 December 2026, first daily brief
 - **India analyst:** wrote the brief and added fund flows for 21, 22 and 23 December. Used all 25 web calls. Saved data was from 27 December, and the brief says so.
 - **Skeptic:** refused the first draft, mainly for leaving out the Riyadh deaths and an Indian reported injured there. Approved the second on condition of one wording fix (a Jeddah substation, not a power station), which was made.

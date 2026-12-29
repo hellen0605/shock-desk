@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-29",
+ "headline": "Two seafarers on the tanker Al Tarf are confirmed dead, and the rupee has had a sharp fall",
+ "risk": "raised",
+ "why": "Ships are still being hit on the Gulf oil route, with two more tankers struck on Monday, and Iran says it will not negotiate unless sanctions and a US naval blockade end. That keeps Indians in the region and India's oil bill at risk. Yet oil barely moved, Indian shares rose and India's fear gauge stayed low.",
+ "why_src": [
+  [
+   "Gulf News, 29 December 2026",
+   "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892"
+  ],
+  [
+   "Reuters via Business Standard, 29 December 2026",
+   "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-as-hormuz-shipping-attacks-stoke-supply-concern-126122900056_1.html"
+  ],
+  [
+   "Business Today, 28 December 2026",
+   "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+  ],
+  [
+   "DSIJ, 29 December 2026",
+   "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-mild-point-positive-start-december-fo-expiry-rising-crude-and-global-tech-weakness-in-focus-61251"
+  ]
+ ],
+ "points": [
+  {
+   "label": "Indian seafarers",
+   "text": "Two seafarers on the tanker Al Tarf, hit off Oman on 24 December, have died, the UN shipping agency IMO has confirmed, according to Marine Insight. The report does not give their nationality. India had earlier said two Indians from the ship were missing and three were injured. We found no Indian government statement on the deaths. The IMO had counted 32 seafarer deaths in the region by 26 December.",
+   "src": [
+    [
+     "Marine Insight, 28 December 2026",
+     "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/"
+    ],
+    [
+     "DD India, 25 December 2026",
+     "https://ddindia.co.in/2026/12/india-condemns-attack-on-nicaragua-flagged-tanker-off-oman-8-indian-sailors-rescued-2-missing/"
+    ]
+   ]
+  },
+  {
+   "label": "Riyadh",
+   "text": "Saudi civil defence said missile debris killed two women, one Egyptian and one Syrian, on 26 December and injured 24 people. Indians are among the injured, but how many and their condition are not given. The Saudi-led coalition said it had intercepted a Houthi cruise missile. This rests on one report, which says India's embassy is helping.",
+   "src": [
+    [
+     "The Morning Voice, 28 December 2026",
+     "https://tmv.in/article/missile-debris-kills-two-and-injures-24-in-riyadh-residential-area"
+    ]
+   ]
+  },
+  {
+   "label": "Gulf shipping and oil",
+   "text": "The UK's maritime agency UKMTO said two tankers were hit by unidentified projectiles near Oman on Monday. At least one crew member was reported hurt; nationality was not given. It is not known who fired. Brent futures settled at $90.15 a barrel on Monday, down 0.7%, and were at $90.56 early today.",
+   "src": [
+    [
+     "Gulf News, 29 December 2026",
+     "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892"
+    ],
+    [
+     "Reuters via Business Standard, 29 December 2026",
+     "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-as-hormuz-shipping-attacks-stoke-supply-concern-126122900056_1.html"
+    ]
+   ]
+  },
+  {
+   "label": "US strike on Cuba",
+   "text": "The US struck a military site and shipyard in Havana's port. President Trump said it was used to build attack drones; that is his claim. Cuba's president said one person was injured. India said it was \"deeply concerned\" and called for restraint. Oil jumped briefly, then the effect faded.",
+   "src": [
+    [
+     "The Week, 28 December 2026",
+     "https://www.theweek.in/news/india/2026/12/28/india-concerned-us-strikes-cuba.html"
+    ],
+    [
+     "Reuters via Business Standard, 29 December 2026",
+     "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-as-hormuz-shipping-attacks-stoke-supply-concern-126122900056_1.html"
+    ]
+   ]
+  },
+  {
+   "label": "Last session, 28 December",
+   "text": "The Nifty rose 0.44% to 25,390.65 and the Sensex 0.41% to 82,519.08. Reports gave no clear reason and noted thin year-end trading. The rupee fell 50 paise to 93.51 per dollar; traders blamed a stronger dollar, dearer oil and Middle East tension. Our own saved prices were taken around Monday's close and differ slightly, so we use the reported closes.",
+   "src": [
+    [
+     "Business Today, 28 December 2026",
+     "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+    ],
+    [
+     "PTI via Deccan Herald, 28 December 2026",
+     "https://www.deccanherald.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar-4269981"
+    ],
+    [
+     "Shock Desk prices, saved 28 December 2026",
+     "https://github.com/hellen0605/shock-desk/blob/e03a43aba41eaf00b5eef660874b9d7cee87ee8e/docs/pulse.json"
+    ]
+   ]
+  },
+  {
+   "label": "Foreign and domestic funds",
+   "text": "On 28 December foreign funds bought a net ₹1,298 crore of shares and domestic funds sold a net ₹442 crore. That reverses last week, when foreign funds sold a net ₹13,805 crore over four sessions, with one tiny buying day on 23 December, and domestic funds bought on all four days. These are provisional figures.",
+   "src": [
+    [
+     "DSIJ, 29 December 2026",
+     "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-mild-point-positive-start-december-fo-expiry-rising-crude-and-global-tech-weakness-in-focus-61251"
+    ],
+    [
+     "Squawk News, 28 December 2026",
+     "https://squawknews.com/news/1165171-after-13-805-crore-of-selling-last-week-fiis-net-buy-1-298-crore"
+    ],
+    [
+     "Shock Desk fund flow log, saved 28 December 2026",
+     "https://github.com/hellen0605/shock-desk/blob/e03a43aba41eaf00b5eef660874b9d7cee87ee8e/data/flows.csv"
+    ]
+   ]
+  }
+ ],
+ "watch": [
+  "A statement from India's government on the two Al Tarf deaths and on the Indians hurt in Riyadh.",
+  "Whether Cuba or the US takes any further military step.",
+  "Whether the rupee steadies after Monday's fall.",
+  "US interest rates: the 10-year US government bond yield was 5.05% in a report early on 29 December."
+ ],
+ "watch_src": [
+  [
+   "Marine Insight, 28 December 2026",
+   "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/"
+  ],
+  [
+   "The Morning Voice, 28 December 2026",
+   "https://tmv.in/article/missile-debris-kills-two-and-injures-24-in-riyadh-residential-area"
+  ],
+  [
+   "The Week, 28 December 2026",
+   "https://www.theweek.in/news/india/2026/12/28/india-concerned-us-strikes-cuba.html"
+  ],
+  [
+   "PTI via Deccan Herald, 28 December 2026",
+   "https://www.deccanherald.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar-4269981"
+  ],
+  [
+   "DSIJ, 29 December 2026",
+   "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-mild-point-positive-start-december-fo-expiry-rising-crude-and-global-tech-weakness-in-focus-61251"
+  ]
+ ],
+ "made_by": "Written by Claude as the India analyst and checked by a separate Claude agent"
+}
